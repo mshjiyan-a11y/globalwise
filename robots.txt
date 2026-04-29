@@ -1,0 +1,34 @@
+# Global Wise - Immigration Consultancy
+# Robots.txt - Search Engine Crawler Instructions
+
+# Allow all crawlers to access the site
+User-agent: *
+Allow: /
+
+# Specify sitemap location
+Sitemap: https://globalwise.de/sitemap.xml
+
+# Crawl-delay: Time to wait between requests (in seconds)
+Crawl-delay: 1
+
+# Request-rate: Requests per hour
+Request-rate: 30/1h
+
+# Block spam bots and unwanted crawlers
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+# Specific rules for certain directories (if needed)
+# User-agent: *
+# Disallow: /private/
+# Disallow: /admin/
+# Disallow: /tmp/
+
+# Cache settings
+Cache-Control: max-age=86400

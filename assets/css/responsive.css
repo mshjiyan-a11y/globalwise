@@ -1,0 +1,193 @@
+/* ═══════════════════════════════════════════════════════
+   Global Wise – Responsive Stylesheet
+════════════════════════════════════════════════════════ */
+
+@media (max-width: 1100px) {
+  .footer-grid { grid-template-columns: 1fr 1fr 1fr; }
+  .footer-grid > div:last-child { grid-column: 1 / -1; }
+  .team-grid { grid-template-columns: repeat(3, 1fr); }
+  .application-layout { grid-template-columns: 280px 1fr; gap: 40px; }
+}
+
+@media (max-width: 900px) {
+  /* Header */
+  .header-inner { padding: 0 24px; }
+  nav { display: none; }
+  .hamburger { display: flex; }
+
+  /* Mega Menu on Mobile */
+  .nav-services-wrapper { position: static; }
+  .mega-menu { position: static; width: 100%; opacity: 0; visibility: hidden; height: 0; overflow: hidden; padding: 0; margin: 0; border: none; box-shadow: none; transform: none; transition: opacity 0.3s ease, height 0.3s ease, padding 0.3s ease; }
+  .nav-services-wrapper.active .mega-menu { opacity: 1; visibility: visible; height: auto; padding: 12px 0; border-top: 1px solid var(--border); }
+  .mega-menu-grid { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  .service-card { padding: 10px 8px; }
+  .service-card-icon { font-size: 18px; margin-bottom: 4px; }
+  .service-card-title { font-size: 11px; }
+  .service-card-desc { font-size: 9px; }
+
+  /* Hero */
+  .hero { grid-template-columns: 1fr; min-height: auto; }
+  .page-hero { grid-template-columns: 1fr; min-height: auto; }
+  .hero-left { padding: 80px 24px 60px; }
+  .page-hero .hero-left { padding: 80px 24px 60px; }
+  .hero-right { height: 360px; }
+  .page-hero .hero-right { height: 320px; }
+  .hero-float-card { display: none; }
+  .hero-trust { flex-wrap: wrap; gap: 16px; }
+
+  /* Sections */
+  .container { padding: 0 24px; }
+  .intro-grid { grid-template-columns: 1fr; gap: 48px; }
+  .intro-right { display: none; }
+  .services-grid { grid-template-columns: 1fr 1fr; }
+  .services-head { flex-direction: column; align-items: flex-start; }
+  .process-steps { grid-template-columns: 1fr 1fr; gap: 40px; }
+  .process-steps::before { display: none; }
+  .testimonials-head { grid-template-columns: 1fr; }
+  .testimonials-grid { grid-template-columns: 1fr; }
+  .blog-grid { grid-template-columns: 1fr; }
+  .blog-grid-equal { grid-template-columns: 1fr 1fr; }
+  .blog-head { flex-direction: column; align-items: flex-start; }
+  .cta-inner { grid-template-columns: 1fr; }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+
+  /* Footer */
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
+
+  /* Agents & Popup */
+  .agents-widget { right: 16px; bottom: 16px; }
+  .smart-popup { left: 16px; bottom: 16px; max-width: calc(100vw - 32px); }
+
+  /* About */
+  .team-grid { grid-template-columns: repeat(2, 1fr); }
+  .values-grid { grid-template-columns: 1fr 1fr; }
+
+  /* Contact */
+  .contact-grid { grid-template-columns: 1fr; gap: 48px; }
+
+  /* Service detail */
+  .service-detail-grid { grid-template-columns: 1fr; }
+  .service-sidebar-card { position: static; }
+
+  /* Blog post */
+  .blog-post-layout { grid-template-columns: 1fr; }
+  .blog-sidebar { position: static; }
+
+  /* Application */
+  .application-layout { grid-template-columns: 1fr; }
+  .application-form-card { padding: 28px; }
+}
+
+@media (max-width: 600px) {
+  .services-grid { grid-template-columns: 1fr; }
+  .process-steps { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .footer-bottom { flex-direction: column; text-align: center; }
+  .cta-actions { flex-direction: row; flex-wrap: wrap; }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 24px; }
+  .team-grid { grid-template-columns: repeat(2, 1fr); }
+  .values-grid { grid-template-columns: 1fr; }
+  .blog-grid-equal { grid-template-columns: 1fr; }
+  .contact-form-card { padding: 24px; }
+  .form-row { grid-template-columns: 1fr; }
+  .application-form-card { padding: 20px; }
+  .hero-ctas { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .modal-body { padding: 20px 20px 24px; }
+  .modal-header { padding: 24px 20px 20px; }
+}
+
+
+/* ═══════════════════════════════════════════════════════
+   PRINT STYLES – Optimize for printing
+════════════════════════════════════════════════════════ */
+@media print {
+  * { background: transparent !important; color: #000 !important; box-shadow: none !important; text-shadow: none !important; }
+  html, body { margin: 0; padding: 0; }
+  
+  /* Hide non-printable elements */
+  .site-header, .site-footer, .modal-overlay, .smart-popup, .agents-widget, 
+  .cta-band, .modal, .hero-float-card, .hamburger, nav, 
+  [class*="sidebar"], button { display: none !important; }
+  
+  /* Page setup */
+  body { font-size: 12pt; line-height: 1.5; }
+  
+  /* Links */
+  a { color: #000; text-decoration: underline; }
+  a[href]::after { content: " (" attr(href) ")"; }
+  
+  /* Headings */
+  h1, h2, h3, h4, h5, h6 { page-break-after: avoid; color: #000; }
+  h1 { font-size: 24pt; }
+  h2 { font-size: 20pt; }
+  h3 { font-size: 16pt; }
+  
+  /* Content */
+  p { orphans: 3; widows: 3; page-break-inside: avoid; }
+  img { max-width: 100%; page-break-inside: avoid; }
+  table { border-collapse: collapse; width: 100%; }
+  thead { display: table-header-group; }
+  tr { page-break-inside: avoid; }
+  
+  /* Container & sections */
+  .container { max-width: 100%; }
+  section { page-break-inside: avoid; margin-bottom: 2rem; }
+  
+  /* Service/Blog cards */
+  .service-card, .blog-card, .team-card { page-break-inside: avoid; margin-bottom: 1rem; }
+  
+  /* Forms */
+  form { display: none; }
+  
+  /* Remove margins for print */
+  .hero, .page-hero { min-height: auto; margin: 0; padding: 2rem 0; }
+  .intro-badge { display: none; }
+}
+
+
+/* ═══════════════════════════════════════════════════════
+   PRINT STYLES – Optimize for printing
+════════════════════════════════════════════════════════ */
+@media print {
+  * { background: transparent !important; color: #000 !important; box-shadow: none !important; text-shadow: none !important; }
+  html, body { margin: 0; padding: 0; }
+  
+  /* Hide non-printable elements */
+  .site-header, .site-footer, .modal-overlay, .smart-popup, .agents-widget, 
+  .cta-band, .modal, .hero-float-card, .hamburger, nav, 
+  [class*="sidebar"], button { display: none !important; }
+  
+  /* Page setup */
+  body { font-size: 12pt; line-height: 1.5; }
+  
+  /* Links */
+  a { color: #000; text-decoration: underline; }
+  a[href]::after { content: " (" attr(href) ")"; }
+  
+  /* Headings */
+  h1, h2, h3, h4, h5, h6 { page-break-after: avoid; color: #000; }
+  h1 { font-size: 24pt; }
+  h2 { font-size: 20pt; }
+  h3 { font-size: 16pt; }
+  
+  /* Content */
+  p { orphans: 3; widows: 3; page-break-inside: avoid; }
+  img { max-width: 100%; page-break-inside: avoid; }
+  table { border-collapse: collapse; width: 100%; }
+  thead { display: table-header-group; }
+  tr { page-break-inside: avoid; }
+  
+  /* Container & sections */
+  .container { max-width: 100%; }
+  section { page-break-inside: avoid; margin-bottom: 2rem; }
+  
+  /* Service/Blog cards */
+  .service-card, .blog-card, .team-card { page-break-inside: avoid; margin-bottom: 1rem; }
+  
+  /* Forms */
+  form { display: none; }
+  
+  /* Remove margins for print */
+  .hero, .page-hero { min-height: auto; margin: 0; padding: 2rem 0; }
+  .intro-badge { display: none; }
+}
