@@ -69,7 +69,25 @@ const translations = {
     'back': '← Back', 'youre-on-list': 'You\'re on the list!', 'advisor-reach-24h': 'One of our advisors will reach out within 24 hours to schedule your free consultation.',
     'close': 'Close', 'popup-text': 'Speak with an advisor within 24 hours — no commitment, no cost.', 'book-call': 'Book My Free Call',
     'faq-label': 'Frequently Asked Questions', 'faq-title-1': 'Got Questions?', 'faq-title-2': 'We Have Answers',
-    'faq-tab-1': 'Visa & Process', 'faq-tab-2': 'Employment', 'faq-tab-3': 'Costs & Timeline', 'faq-tab-4': 'Documents', 'faq-tab-5': 'Settlement', 'faq-tab-6': 'Credentials'
+    'faq-tab-1': 'Visa & Process', 'faq-tab-2': 'Employment', 'faq-tab-3': 'Costs & Timeline', 'faq-tab-4': 'Documents', 'faq-tab-5': 'Settlement', 'faq-tab-6': 'Credentials',
+    'about-hero-eyebrow': 'Our Story', 'about-hero-trust': 'trust,\ndiriven by', 'about-hero-sub': 'For over twelve years, Global Wise has been the compass for thousands of individuals starting a new chapter in Germany. We know what it takes — because we have lived it ourselves.',
+    'about-btn-apply': 'Start Your Application', 'about-btn-touch': 'Get in Touch',
+    'successful-visa-cases': 'Successful Visa Cases', 'application-success': 'Application Success Rate',
+    'countries-represented': 'Countries Represented', 'about-global-wise': 'About Global Wise',
+    'more-than-consultancy': 'More than a consultancy — a guide for life',
+    'about-body-1': 'Global Wise was founded in Berlin in 2012 by a team of immigration lawyers, HR specialists and career advisors who saw how overwhelming the German immigration system could be for talented people arriving from abroad.',
+    'about-body-2': 'Today we are a team of 30+ professionals, all dedicated to a single mission: making Germany accessible — not just legally, but emotionally and practically.',
+    'licensed-authorities': 'Licensed by German Authorities', 'licensed-desc-about': 'We are fully registered and regulated under German immigration law.',
+    'globally-connected': 'Globally Connected', 'globally-desc': 'Partnerships with embassies, employers, universities and relocation services across Europe.',
+    'people-first': 'People-First Approach', 'people-first-desc': 'Every case is personal to us. We care about outcomes, not just paperwork.',
+    'expert-advisors-berlin': 'Expert advisors in our Berlin office',
+    'our-journey': 'Our Journey', 'decade-milestones': 'A decade of milestones',
+    'our-values': 'Our Values', 'what-guides': 'What guides everything we do',
+    'our-people': 'Our People', 'advisors-journey': 'The advisors behind your journey',
+    'reach-out': 'Get In Touch', 'contact-headline': 'We\'re here to answer your questions.',
+    'contact-subtitle': 'Whether you have a quick question or are ready to begin your application — our team responds within one business day.',
+    'send-message': 'Send Us a Message', 'response-guarantee': 'We\'ll get back to you within one business day.',
+    'contact-info-title': 'Contact Information'
   },
 
   de: {
@@ -137,7 +155,25 @@ const translations = {
     'back': '← Zurück', 'youre-on-list': 'Sie stehen auf der Liste!', 'advisor-reach-24h': 'Einer unserer Berater wird sich innerhalb von 24 Stunden bei Ihnen melden, um Ihre kostenlose Beratung zu planen.',
     'close': 'Schließen', 'popup-text': 'Sprechen Sie innerhalb von 24 Stunden mit einem Berater — keine Verpflichtung, keine Kosten.', 'book-call': 'Buchen Sie meinen kostenlosen Anruf',
     'faq-label': 'Häufig gestellte Fragen', 'faq-title-1': 'Haben Sie Fragen?', 'faq-title-2': 'Wir haben Antworten',
-    'faq-tab-1': 'Visum & Prozess', 'faq-tab-2': 'Beschäftigung', 'faq-tab-3': 'Kosten & Zeitplan', 'faq-tab-4': 'Dokumente', 'faq-tab-5': 'Ansiedlung', 'faq-tab-6': 'Qualifikationen'
+    'faq-tab-1': 'Visum & Prozess', 'faq-tab-2': 'Beschäftigung', 'faq-tab-3': 'Kosten & Zeitplan', 'faq-tab-4': 'Dokumente', 'faq-tab-5': 'Ansiedlung', 'faq-tab-6': 'Qualifikationen',
+    'about-hero-eyebrow': 'Unsere Geschichte', 'about-hero-trust': 'Vertrauen,\ngetrieben von', 'about-hero-sub': 'Seit über zwölf Jahren ist Global Wise der Kompass für Tausende von Menschen, die ein neues Kapitel in Deutschland beginnen. Wir wissen, was es braucht — weil wir es selbst gelebt haben.',
+    'about-btn-apply': 'Starten Sie Ihre Bewerbung', 'about-btn-touch': 'Kontaktieren Sie uns',
+    'successful-visa-cases': 'Erfolgreiche Visafälle', 'application-success': 'Erfolgsquote Bewerbung',
+    'countries-represented': 'Länder vertreten', 'about-global-wise': 'Über Global Wise',
+    'more-than-consultancy': 'Mehr als eine Beratung — ein Leitfaden für das Leben',
+    'about-body-1': 'Global Wise wurde 2012 in Berlin von einem Team von Einwanderungsanwälten, Personalfachleuten und Karriereberatern gegründet, die sahen, wie überwältigend das deutsche Einwanderungssystem für talentierte Menschen aus dem Ausland sein kann.',
+    'about-body-2': 'Heute sind wir ein Team von 30+ Fachleuten, die sich alle einer einzigen Mission widmen: Deutschland zugänglich zu machen — nicht nur rechtlich, sondern auch emotional und praktisch.',
+    'licensed-authorities': 'Von deutschen Behörden lizenziert', 'licensed-desc-about': 'Wir sind vollständig registriert und reguliert unter deutschem Einwanderungsrecht.',
+    'globally-connected': 'Weltweit verbunden', 'globally-desc': 'Partnerschaften mit Botschaften, Arbeitgebern, Universitäten und Umzugsservices in ganz Europa.',
+    'people-first': 'Menschen an erster Stelle', 'people-first-desc': 'Jeder Fall ist uns persönlich. Wir kümmern uns um Ergebnisse, nicht nur um Papierkrieg.',
+    'expert-advisors-berlin': 'Experte Berater in unserem Berliner Büro',
+    'our-journey': 'Unsere Reise', 'decade-milestones': 'Ein Jahrzehnt der Meilensteine',
+    'our-values': 'Unsere Werte', 'what-guides': 'Was alles leitet, was wir tun',
+    'our-people': 'Unsere Menschen', 'advisors-journey': 'Die Berater hinter Ihrer Reise',
+    'reach-out': 'Kontaktieren Sie Uns', 'contact-headline': 'Wir sind hier, um Ihre Fragen zu beantworten.',
+    'contact-subtitle': 'Egal, ob Sie eine schnelle Frage haben oder bereit sind, mit Ihrer Anwendung zu beginnen — unser Team antwortet innerhalb eines Arbeitstages.',
+    'send-message': 'Senden Sie uns eine Nachricht', 'response-guarantee': 'Wir werden Ihnen innerhalb eines Arbeitstages antworten.',
+    'contact-info-title': 'Kontaktinformation'
   },
 
   tr: {
@@ -205,7 +241,25 @@ const translations = {
     'back': '← Geri', 'youre-on-list': 'Siz Listede Varsınız!', 'advisor-reach-24h': 'Danışmanlarımızdan biri 24 saat içinde sizinle iletişime geçecek ve ücretsiz danışmanızı programlayacaktır.',
     'close': 'Kapat', 'popup-text': '24 saat içinde bir danışman ile konuşun — hiçbir yükümlülük, hiçbir maliyet.', 'book-call': 'Ücretsiz Aramamı Ayırt Et',
     'faq-label': 'Sık Sorulan Sorular', 'faq-title-1': 'Sorularınız mı var?', 'faq-title-2': 'Biz Cevaplarımız Var',
-    'faq-tab-1': 'Vize & Süreç', 'faq-tab-2': 'İstihdam', 'faq-tab-3': 'Maliyetler & Zaman Çizelgesi', 'faq-tab-4': 'Belgeler', 'faq-tab-5': 'Yerleşme', 'faq-tab-6': 'Yeterlik'
+    'faq-tab-1': 'Vize & Süreç', 'faq-tab-2': 'İstihdam', 'faq-tab-3': 'Maliyetler & Zaman Çizelgesi', 'faq-tab-4': 'Belgeler', 'faq-tab-5': 'Yerleşme', 'faq-tab-6': 'Yeterlik',
+    'about-hero-eyebrow': 'Bizim Hikayemiz', 'about-hero-trust': 'güven,\ntarafından yürütülen', 'about-hero-sub': 'On iki yıldan fazla bir süredir, Global Wise, Almanya\'da yeni bir bölüm başlayan binlerce bireyin pusulası olmuştur. Bunun neye gerek olduğunu biliyoruz — çünkü biz onu yaşadık.',
+    'about-btn-apply': 'Başvurunuzu Başlatın', 'about-btn-touch': 'İletişime Geçin',
+    'successful-visa-cases': 'Başarılı Viza Vakaları', 'application-success': 'Başvuru Başarı Oranı',
+    'countries-represented': 'Temsil Edilen Ülkeler', 'about-global-wise': 'Global Wise Hakkında',
+    'more-than-consultancy': 'Danışmanlıktan fazlası — yaşamın rehberi',
+    'about-body-1': 'Global Wise, 2012\'de Berlin\'de, yabancılardan gelen yetenekli insanlar için Alman göç sisteminin ne kadar bunaltıcı olabileceğini gören göçmenlik avukatları, İK uzmanları ve kariyer danışmanlarından oluşan bir ekip tarafından kurulmuştur.',
+    'about-body-2': 'Bugün, hepsi tek bir misyona adanan 30+ uzmanlardan oluşan bir ekibiz: Almanya\'yı erişilebilir kılmak — sadece yasal olarak değil, duygusal ve pratik olarak da.',
+    'licensed-authorities': 'Alman Makamları Tarafından Lisanslı', 'licensed-desc-about': 'Alman göç hukuku altında tamamen kayıtlı ve düzenlenmiş durumdayız.',
+    'globally-connected': 'Dünya Çapında Bağlantılı', 'globally-desc': 'Avrupa çapında büyükelçilikler, işverenler, üniversiteler ve taşınma hizmetleriyle ortaklıklar.',
+    'people-first': 'İnsan Odaklı Yaklaşım', 'people-first-desc': 'Her dava bizim için kişiseldir. Sonuçları önemsiyoruz, sadece kağıt işini değil.',
+    'expert-advisors-berlin': 'Berlin ofisimizde Uzman danışmanlar',
+    'our-journey': 'Bizim Yolculuğumuz', 'decade-milestones': 'Bir on yılın dönüm noktaları',
+    'our-values': 'Bizim Değerlerimiz', 'what-guides': 'Yaptığımız her şeyi kılavuzlayan',
+    'our-people': 'Bizim Halkımız', 'advisors-journey': 'Sizin yolculuğunuzun arkasında danışmanlar',
+    'reach-out': 'İletişime Geçin', 'contact-headline': 'Sorularınıza cevap vermek için buradayız.',
+    'contact-subtitle': 'Hızlı bir sorunuz olsun veya uygulamanıza başlamaya hazır olun — ekibimiz bir iş günü içinde yanıt verir.',
+    'send-message': 'Bize Bir Mesaj Gönderin', 'response-guarantee': 'Bir iş günü içinde size geri döneceğiz.',
+    'contact-info-title': 'İletişim Bilgileri'
   }
 };
 
