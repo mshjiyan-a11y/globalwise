@@ -63,6 +63,37 @@
 <a href="#main-content" class="skip-to-main" style="position:absolute;top:-40px;left:0;background:#002E6B;color:#fff;padding:8px 16px;text-decoration:none;font-size:12px;z-index:99999">Skip to main content</a>
 <script>document.querySelector('.skip-to-main').addEventListener('focus', function() { this.style.top = '0'; }); document.querySelector('.skip-to-main').addEventListener('blur', function() { this.style.top = '-40px'; }); </script>
 
+<!-- ═══ TOP BAR ═════════════════════════════════════════ -->
+<div class="top-bar">
+  <div class="top-bar-inner">
+    <div class="top-bar-left">
+      <a href="tel:+49301234567" class="top-bar-item" title="Call us">
+        <span class="top-bar-icon">📞</span>
+        <span class="top-bar-text" data-i18n="call-us">+49 30 12345-678</span>
+      </a>
+      <div class="top-bar-divider"></div>
+      <a href="mailto:info@globalwise.de" class="top-bar-item" title="Email us">
+        <span class="top-bar-icon">✉️</span>
+        <span class="top-bar-text" data-i18n="email-us">info@globalwise.de</span>
+      </a>
+    </div>
+    <div class="top-bar-right">
+      <div class="top-bar-socials">
+        <a href="https://linkedin.com/company/globalwise" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn" data-i18n="LinkedIn">🔗</a>
+        <a href="https://facebook.com/globalwise.germany" target="_blank" rel="noopener noreferrer" class="social-link" title="Facebook" data-i18n="Facebook">f</a>
+        <a href="https://instagram.com/globalwise.berlin" target="_blank" rel="noopener noreferrer" class="social-link" title="Instagram" data-i18n="Instagram">📷</a>
+      </div>
+      <div class="top-bar-divider"></div>
+      <div class="top-bar-language">
+        <select onchange="setLanguage(this.value)" aria-label="Select language" class="language-select">
+          <option value="en">English</option>
+          <option value="de">Deutsch</option>
+          <option value="tr">Türkçe</option>
+        </select>
+      </div>
+    </div>
+  </div>
+</div>
 
 <!-- ═══ HEADER ═══════════════════════════════════════════ -->
 <header class="site-header" id="site-header">

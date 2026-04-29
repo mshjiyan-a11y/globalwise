@@ -34,8 +34,27 @@ body { font-family: var(--font-sans); background: var(--soft-white); color: var(
 a { color: inherit; text-decoration: none; }
 img { display: block; max-width: 100%; }
 
+/* ─── TOP BAR ────────────────────────────────────────── */
+.top-bar { position: fixed; top: 0; left: 0; right: 0; z-index: 950; background: linear-gradient(135deg, #2f4f6f 0%, #3d6080 100%); border-bottom: 1px solid rgba(255,255,255,0.1); padding: 10px 0; }
+.top-bar-inner { max-width: var(--max-w); margin: 0 auto; padding: 0 40px; display: flex; align-items: center; justify-content: space-between; height: 36px; }
+.top-bar-left { display: flex; align-items: center; gap: 16px; }
+.top-bar-item { display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 400; color: rgba(255,255,255,0.85); transition: color var(--transition); }
+.top-bar-item:hover { color: #ffffff; }
+.top-bar-icon { font-size: 14px; display: inline-flex; align-items: center; }
+.top-bar-text { letter-spacing: 0.02em; }
+.top-bar-divider { width: 1px; height: 20px; background: rgba(255,255,255,0.2); }
+.top-bar-right { display: flex; align-items: center; gap: 16px; }
+.top-bar-socials { display: flex; align-items: center; gap: 12px; }
+.social-link { width: 26px; height: 26px; border-radius: 50%; background: rgba(255,255,255,0.15); display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: 700; color: rgba(255,255,255,0.8); transition: all var(--transition); text-decoration: none; flex-shrink: 0; }
+.social-link:hover { background: rgba(255,255,255,0.25); color: #ffffff; transform: translateY(-2px); }
+.top-bar-language { display: flex; align-items: center; }
+.language-select { padding: 6px 10px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); border-radius: 3px; font-size: 11px; font-weight: 500; color: rgba(255,255,255,0.85); cursor: pointer; transition: all var(--transition); font-family: var(--font-sans); }
+.language-select:hover { background: rgba(255,255,255,0.15); border-color: rgba(255,255,255,0.4); }
+.language-select:focus { outline: none; background: rgba(255,255,255,0.2); border-color: rgba(255,255,255,0.5); box-shadow: 0 0 0 2px rgba(255,255,255,0.1); }
+.language-select option { background: var(--blue-deep); color: white; }
+
 /* ─── HEADER ─────────────────────────────────────────── */
-.site-header { position: fixed; top: 0; left: 0; right: 0; z-index: 900; background: rgba(249,250,251,0.92); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--border); transition: box-shadow var(--transition); }
+.site-header { position: fixed; top: 36px; left: 0; right: 0; z-index: 900; background: rgba(249,250,251,0.92); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--border); transition: box-shadow var(--transition); }
 .site-header.scrolled { box-shadow: 0 2px 24px rgba(47,79,111,0.07); }
 .header-inner { max-width: var(--max-w); margin: 0 auto; padding: 0 40px; height: 68px; display: flex; align-items: center; justify-content: space-between; }
 .logo { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
@@ -72,12 +91,9 @@ nav { display: flex; align-items: center; gap: 8px; }
 
 /* ─── LANGUAGE SWITCHER ──────────────────────────────– */
 .language-switcher { display: none !important; }
-.language-switcher select { padding: 6px 10px; background: var(--white); border: 1px solid var(--border); border-radius: 4px; font-size: 12px; font-weight: 500; color: var(--text-dark); cursor: pointer; transition: all var(--transition); font-family: var(--font-sans); }
-.language-switcher select:hover { border-color: var(--blue-deep); background: var(--cream); }
-.language-switcher select:focus { outline: none; border-color: var(--blue-deep); box-shadow: 0 0 0 2px rgba(58, 134, 190, 0.1); }
 
 
-.hero { padding-top: 68px; min-height: 100vh; display: grid; grid-template-columns: 1fr 1fr; overflow: hidden; }
+.hero { padding-top: 104px; min-height: 100vh; display: grid; grid-template-columns: 1fr 1fr; overflow: hidden; }
 .hero-left { display: flex; flex-direction: column; justify-content: center; padding: 100px 60px 100px 40px; padding-left: max(40px, calc((100vw - var(--max-w)) / 2 + 40px)); }
 .hero-eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 28px; }
 .hero-eyebrow::before { content: ''; display: block; width: 28px; height: 1px; background: var(--accent); }

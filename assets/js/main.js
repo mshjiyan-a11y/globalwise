@@ -109,7 +109,9 @@ const translations = {
     'job-placement-support': 'Job Placement Support', 'job-placement-support-desc': 'Connections with leading employers, CV optimization, interview coaching, and salary negotiation.',
     'housing-assistance': 'Housing Assistance', 'housing-assistance-desc': 'Curated apartment listings, rental application support, and landlord negotiations.',
     'settlement-prep': 'Settlement Preparation', 'settlement-prep-desc': 'Pre-arrival orientation, banking setup, registration guidance, and first-week checklists.',
-    'ongoing-support': 'Ongoing Support', 'ongoing-support-desc': 'Even after arrival, we\'re your trusted contact for questions, extensions, and family reunification.'
+    'ongoing-support': 'Ongoing Support', 'ongoing-support-desc': 'Even after arrival, we\'re your trusted contact for questions, extensions, and family reunification.',
+    // TOP BAR TRANSLATIONS
+    'call-us': '+49 30 12345-678', 'email-us': 'info@globalwise.de', 'LinkedIn': 'LinkedIn', 'Facebook': 'Facebook', 'Instagram': 'Instagram'
   },
 
   de: {
@@ -217,7 +219,9 @@ const translations = {
     'job-placement-support': 'Unterstützung bei der Jobvermittlung', 'job-placement-support-desc': 'Verbindungen zu führenden Arbeitgebern, CV-Optimierung, Interview-Coaching und Gehaltsverhandlungen.',
     'housing-assistance': 'Wohnungsunterstützung', 'housing-assistance-desc': 'Kuratierte Angebotslisten, Unterstützung bei Mietanträgen und Vermieterverhandlungen.',
     'settlement-prep': 'Ansiedlungsvorbereitung', 'settlement-prep-desc': 'Vor-Ankunfts-Orientierung, Bankkontoeinrichtung, Registrierungsleitfaden und Checklisten für die erste Woche.',
-    'ongoing-support': 'Laufende Unterstützung', 'ongoing-support-desc': 'Auch nach der Ankunft sind wir Ihr vertrauenswürdiger Ansprechpartner für Fragen, Verlängerungen und Familienzusammenführung.'
+    'ongoing-support': 'Laufende Unterstützung', 'ongoing-support-desc': 'Auch nach der Ankunft sind wir Ihr vertrauenswürdiger Ansprechpartner für Fragen, Verlängerungen und Familienzusammenführung.',
+    // TOP BAR TRANSLATIONS
+    'call-us': '+49 30 12345-678', 'email-us': 'info@globalwise.de', 'LinkedIn': 'LinkedIn', 'Facebook': 'Facebook', 'Instagram': 'Instagram'
   },
 
   tr: {
@@ -325,7 +329,9 @@ const translations = {
     'job-placement-support': 'İş Yerleştirme Desteği', 'job-placement-support-desc': 'Öncü işverenlerle bağlantılar, CV optimizasyonu, mülakat koçluğu ve maaş müzakere.',
     'housing-assistance': 'Konut Yardımı', 'housing-assistance-desc': 'Seçilmiş apartman listeleri, kira başvuru desteği ve ev sahibi müzakere.',
     'settlement-prep': 'Yerleşme Hazırlığı', 'settlement-prep-desc': 'Ön varış oryantasyonu, bankacılık kurulumu, kayıt rehberliği ve ilk hafta kontrol listeleri.',
-    'ongoing-support': 'Devam Eden Destek', 'ongoing-support-desc': 'Varıştan sonra bile, uzatmalar, sorular ve aile birleştirilmesi için güvenilir kişi kontağınız.'
+    'ongoing-support': 'Devam Eden Destek', 'ongoing-support-desc': 'Varıştan sonra bile, uzatmalar, sorular ve aile birleştirilmesi için güvenilir kişi kontağınız.',
+    // TOP BAR TRANSLATIONS
+    'call-us': '+49 30 12345-678', 'email-us': 'info@globalwise.de', 'LinkedIn': 'LinkedIn', 'Facebook': 'Facebook', 'Instagram': 'Instagram'
   }
 };
 

@@ -10,6 +10,11 @@
 }
 
 @media (max-width: 900px) {
+  /* Top Bar */
+  .top-bar-inner { padding: 0 24px; }
+  .top-bar-text { display: none; }
+  .top-bar-item { gap: 4px; }
+  
   /* Header */
   .header-inner { padding: 0 24px; }
   nav { display: none; }
