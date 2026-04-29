@@ -488,6 +488,46 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { outline: non
 .blog-sidebar-card { background: var(--white); border: 1px solid var(--border); border-radius: 6px; padding: 28px; margin-bottom: 24px; }
 .blog-sidebar-title { font-family: var(--font-serif); font-size: 18px; font-weight: 400; color: var(--text-dark); margin-bottom: 16px; }
 
+/* ═══════════════════════════════════════════════════════
+   NEW SECTIONS – SUCCESS METRICS, WHY CHOOSE US, INCLUDED
+═════════════════════════════════════════════════════════ */
+
+/* ─── SUCCESS METRICS SECTION ─────────────────────────── */
+.success-metrics-section { padding: 120px 0; background: linear-gradient(135deg, var(--ice) 0%, var(--cream) 100%); }
+.metrics-header { text-align: center; margin-bottom: 80px; }
+.metrics-header .section-label { margin-bottom: 16px; }
+.metrics-header .section-title { margin-bottom: 0; }
+.metrics-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 40px; }
+.metric-card { text-align: center; padding: 40px; background: var(--white); border-radius: 8px; border: 1px solid var(--border); transition: all var(--transition); }
+.metric-card:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(47,79,111,0.12); border-color: var(--accent); }
+.metric-number { font-family: var(--font-serif); font-size: clamp(42px, 8vw, 64px); font-weight: 300; color: var(--blue-deep); line-height: 1.1; letter-spacing: -0.02em; margin-bottom: 8px; }
+.metric-label { font-size: 15px; font-weight: 500; color: var(--text-dark); margin-bottom: 12px; letter-spacing: 0.01em; }
+.metric-detail { font-size: 13.5px; color: var(--text-light); line-height: 1.7; font-weight: 300; }
+
+/* ─── WHY CHOOSE US SECTION ──────────────────────────── */
+.why-choose-section { padding: 120px 0; background: var(--white); }
+.why-header { text-align: center; margin-bottom: 80px; }
+.why-header .section-label { margin-bottom: 16px; }
+.why-header .section-title { margin-bottom: 0; }
+.why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px; }
+.why-card { padding: 36px; border-radius: 8px; border: 1px solid var(--border); background: var(--soft-white); transition: all var(--transition); display: flex; flex-direction: column; }
+.why-card:hover { border-color: var(--accent); background: var(--ice); transform: translateY(-4px); box-shadow: 0 12px 32px rgba(74,127,160,0.1); }
+.why-icon { font-size: 32px; margin-bottom: 16px; line-height: 1; width: 50px; height: 50px; display: flex; align-items: center; justify-content: center; background: var(--white); border-radius: 6px; }
+.why-title { font-family: var(--font-serif); font-size: 18px; font-weight: 400; color: var(--text-dark); margin-bottom: 12px; letter-spacing: -0.01em; }
+.why-desc { font-size: 14px; color: var(--text-light); line-height: 1.75; font-weight: 300; margin: 0; }
+
+/* ─── WHAT'S INCLUDED SECTION ─────────────────────────── */
+.whats-included-section { padding: 120px 0; background: linear-gradient(135deg, var(--cream) 0%, var(--white) 100%); }
+.included-header { text-align: center; margin-bottom: 80px; }
+.included-header .section-label { margin-bottom: 16px; }
+.included-header .section-title { margin-bottom: 0; }
+.included-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 32px; }
+.included-item { text-align: center; padding: 32px 24px; background: var(--white); border-radius: 8px; border: 1px solid var(--border); transition: all var(--transition); }
+.included-item:hover { border-color: var(--accent); box-shadow: 0 12px 32px rgba(47,79,111,0.08); transform: translateY(-3px); }
+.included-icon { font-size: 44px; margin-bottom: 16px; line-height: 1; }
+.included-title { font-family: var(--font-serif); font-size: 16px; font-weight: 400; color: var(--text-dark); margin-bottom: 10px; letter-spacing: -0.01em; }
+.included-desc { font-size: 13.5px; color: var(--text-light); line-height: 1.7; font-weight: 300; margin: 0; }
+
 /* ─── APPLICATION PAGE ────────────────────────────────── */
 .application-layout { display: grid; grid-template-columns: 340px 1fr; gap: 60px; padding: 80px 0; align-items: start; }
 .application-sidebar-title { font-family: var(--font-serif); font-size: 26px; font-weight: 300; color: var(--text-dark); margin-bottom: 10px; }

@@ -87,7 +87,29 @@ const translations = {
     'reach-out': 'Get In Touch', 'contact-headline': 'We\'re here to answer your questions.',
     'contact-subtitle': 'Whether you have a quick question or are ready to begin your application — our team responds within one business day.',
     'send-message': 'Send Us a Message', 'response-guarantee': 'We\'ll get back to you within one business day.',
-    'contact-info-title': 'Contact Information'
+    'contact-info-title': 'Contact Information',
+    // NEW SECTIONS - SUCCESS METRICS, WHY CHOOSE US, WHATS INCLUDED
+    'our-impact': 'Our Impact', 'success-metrics-title': 'Proven results, real people',
+    'metric-cases': '30,000+', 'metric-cases-desc': 'Successful Immigration Cases', 'metric-cases-detail': 'From initial consultation to permanent residency, we\'ve guided thousands to their German dream.',
+    'metric-success': '98%', 'metric-success-desc': 'Visa Approval Rate', 'metric-success-detail': 'Our rigorous preparation ensures applications succeed where others fail.',
+    'metric-speed': '6 weeks', 'metric-speed-desc': 'Average Processing Speed', 'metric-speed-detail': 'Strategic preparation and direct authority relationships accelerate your approval.',
+    'metric-languages': '12+', 'metric-languages-desc': 'Languages Supported', 'metric-languages-detail': 'English, German, Turkish, Arabic, Russian, Polish, Hindi, Portuguese, Vietnamese and more.',
+    'our-difference': 'Our Difference', 'why-choose-title': 'Why Global Wise stands out',
+    'fast-execution': 'Fast Execution', 'fast-execution-desc': 'Direct relationships with authorities, pre-arranged document checklists, and expedited review processes mean your visa moves faster.',
+    'transparent-pricing': 'Transparent Pricing', 'transparent-pricing-desc': 'No hidden fees. We break down every cost upfront. You always know what you\'re paying for and why.',
+    'data-driven': 'Data-Driven Strategy', 'data-driven-desc': 'We analyze thousands of cases, track approval patterns, and tailor your application to what authorities actually want.',
+    'personal-advisors': 'Personal Advisors', 'personal-advisors-desc': 'You get a dedicated point person, not a chatbot. Someone who knows your case inside and out, available by email or phone.',
+    'licensed-regulated': 'Licensed & Regulated', 'licensed-regulated-desc': 'Certified by German immigration authorities. We operate within the highest legal and ethical standards.',
+    'holistic-support': 'Holistic Support', 'holistic-support-desc': 'From visa strategy to job search, housing guidance, language coaching — we support your entire relocation journey.',
+    'service-package': 'Complete Package', 'whats-included-title': 'What\'s included in every service',
+    'profile-assessment': 'Profile Assessment', 'profile-assessment-desc': 'Deep review of your background, qualifications, and goals to identify the best visa pathway.',
+    'personalized-roadmap': 'Personalized Roadmap', 'personalized-roadmap-desc': 'Step-by-step strategy tailored to your specific situation, timeline, and goals.',
+    'document-preparation': 'Document Preparation', 'document-preparation-desc': 'We prepare, review, translate, and certify all required documentation for flawless submissions.',
+    'authority-coordination': 'Authority Coordination', 'authority-coordination-desc': 'Direct communication with embassies and authorities to track progress and address requests immediately.',
+    'job-placement-support': 'Job Placement Support', 'job-placement-support-desc': 'Connections with leading employers, CV optimization, interview coaching, and salary negotiation.',
+    'housing-assistance': 'Housing Assistance', 'housing-assistance-desc': 'Curated apartment listings, rental application support, and landlord negotiations.',
+    'settlement-prep': 'Settlement Preparation', 'settlement-prep-desc': 'Pre-arrival orientation, banking setup, registration guidance, and first-week checklists.',
+    'ongoing-support': 'Ongoing Support', 'ongoing-support-desc': 'Even after arrival, we\'re your trusted contact for questions, extensions, and family reunification.'
   },
 
   de: {
@@ -173,7 +195,29 @@ const translations = {
     'reach-out': 'Kontaktieren Sie Uns', 'contact-headline': 'Wir sind hier, um Ihre Fragen zu beantworten.',
     'contact-subtitle': 'Egal, ob Sie eine schnelle Frage haben oder bereit sind, mit Ihrer Anwendung zu beginnen — unser Team antwortet innerhalb eines Arbeitstages.',
     'send-message': 'Senden Sie uns eine Nachricht', 'response-guarantee': 'Wir werden Ihnen innerhalb eines Arbeitstages antworten.',
-    'contact-info-title': 'Kontaktinformation'
+    'contact-info-title': 'Kontaktinformation',
+    // NEW SECTIONS - SUCCESS METRICS, WHY CHOOSE US, WHATS INCLUDED
+    'our-impact': 'Unsere Auswirkungen', 'success-metrics-title': 'Bewiesene Ergebnisse, echte Menschen',
+    'metric-cases': '30.000+', 'metric-cases-desc': 'Erfolgreiche Einwanderungsfälle', 'metric-cases-detail': 'Von der Erstberatung bis zur Daueraufenthaltserlaubnis haben wir Tausenden ihren deutschen Traum ermöglicht.',
+    'metric-success': '98%', 'metric-success-desc': 'Visa-Genehmigungsquote', 'metric-success-detail': 'Unsere gründliche Vorbereitung stellt sicher, dass Anträge erfolgreich sind, wenn andere fehlschlagen.',
+    'metric-speed': '6 Wochen', 'metric-speed-desc': 'Durchschnittliche Bearbeitungsgeschwindigkeit', 'metric-speed-detail': 'Strategische Vorbereitung und direkte Behördenkontakte beschleunigen Ihre Genehmigung.',
+    'metric-languages': '12+', 'metric-languages-desc': 'Sprachunterstützung', 'metric-languages-detail': 'Englisch, Deutsch, Türkisch, Arabisch, Russisch, Polnisch, Hindi, Portugiesisch, Vietnamesisch und mehr.',
+    'our-difference': 'Unser Unterschied', 'why-choose-title': 'Warum Global Wise hervorsticht',
+    'fast-execution': 'Schnelle Ausführung', 'fast-execution-desc': 'Direkte Behördenkontakte, vorbereitete Dokumentenchecklisten und beschleunigte Überprüfungsprozesse bedeuten, dass Ihr Visum schneller voranschreitet.',
+    'transparent-pricing': 'Transparente Preisgestaltung', 'transparent-pricing-desc': 'Keine versteckten Gebühren. Wir schlüsseln jeden Kostenaufwand im Voraus auf. Sie wissen immer, wofür Sie bezahlen und warum.',
+    'data-driven': 'Datengesteuerte Strategie', 'data-driven-desc': 'Wir analysieren Tausende von Fällen, verfolgen Genehmigungsmuster und passen Ihren Antrag darauf an, was Behörden wirklich wollen.',
+    'personal-advisors': 'Persönliche Berater', 'personal-advisors-desc': 'Sie erhalten einen engagierten Ansprechpartner, keinen Chatbot. Jemanden, der Ihren Fall in- und auswendig kennt, per E-Mail oder Telefon erreichbar.',
+    'licensed-regulated': 'Lizenziert & Reguliert', 'licensed-regulated-desc': 'Von deutschen Einwanderungsbehörden zertifiziert. Wir handeln nach den höchsten rechtlichen und ethischen Standards.',
+    'holistic-support': 'Umfassende Unterstützung', 'holistic-support-desc': 'Von der Visa-Strategie über die Jobsuche, Wohnungsberatung bis zum Sprachcoaching — wir unterstützen Ihre gesamte Umzugsreise.',
+    'service-package': 'Komplettpaket', 'whats-included-title': 'Was in jedem Service enthalten ist',
+    'profile-assessment': 'Profil-Bewertung', 'profile-assessment-desc': 'Tiefe Überprüfung Ihres Hintergrunds, Ihrer Qualifikationen und Ziele, um den besten Visa-Weg zu identifizieren.',
+    'personalized-roadmap': 'Personalisierte Roadmap', 'personalized-roadmap-desc': 'Schritt-für-Schritt-Strategie, die auf Ihre spezifische Situation, Ihren Zeitrahmen und Ihre Ziele zugeschnitten ist.',
+    'document-preparation': 'Dokumentenvorbereitung', 'document-preparation-desc': 'Wir bereiten alle erforderlichen Unterlagen vor, überprüfen, übersetzen und beglaubigen sie für fehlerfreie Einreichungen.',
+    'authority-coordination': 'Behördenkoordination', 'authority-coordination-desc': 'Direkte Kommunikation mit Botschaften und Behörden, um den Fortschritt zu verfolgen und Anfragen sofort zu bearbeiten.',
+    'job-placement-support': 'Unterstützung bei der Jobvermittlung', 'job-placement-support-desc': 'Verbindungen zu führenden Arbeitgebern, CV-Optimierung, Interview-Coaching und Gehaltsverhandlungen.',
+    'housing-assistance': 'Wohnungsunterstützung', 'housing-assistance-desc': 'Kuratierte Angebotslisten, Unterstützung bei Mietanträgen und Vermieterverhandlungen.',
+    'settlement-prep': 'Ansiedlungsvorbereitung', 'settlement-prep-desc': 'Vor-Ankunfts-Orientierung, Bankkontoeinrichtung, Registrierungsleitfaden und Checklisten für die erste Woche.',
+    'ongoing-support': 'Laufende Unterstützung', 'ongoing-support-desc': 'Auch nach der Ankunft sind wir Ihr vertrauenswürdiger Ansprechpartner für Fragen, Verlängerungen und Familienzusammenführung.'
   },
 
   tr: {
@@ -259,7 +303,29 @@ const translations = {
     'reach-out': 'İletişime Geçin', 'contact-headline': 'Sorularınıza cevap vermek için buradayız.',
     'contact-subtitle': 'Hızlı bir sorunuz olsun veya uygulamanıza başlamaya hazır olun — ekibimiz bir iş günü içinde yanıt verir.',
     'send-message': 'Bize Bir Mesaj Gönderin', 'response-guarantee': 'Bir iş günü içinde size geri döneceğiz.',
-    'contact-info-title': 'İletişim Bilgileri'
+    'contact-info-title': 'İletişim Bilgileri',
+    // NEW SECTIONS - SUCCESS METRICS, WHY CHOOSE US, WHATS INCLUDED
+    'our-impact': 'Bizim Etkimiz', 'success-metrics-title': 'Kanıtlanmış Sonuçlar, Gerçek İnsanlar',
+    'metric-cases': '30.000+', 'metric-cases-desc': 'Başarılı Göçmen Durumları', 'metric-cases-detail': 'İlk danışmandan kalıcı ikamet izne kadar, binlercesini Alman rüyalarına yönlendirdik.',
+    'metric-success': '%98', 'metric-success-desc': 'Viza Onay Oranı', 'metric-success-detail': 'Titiz hazırlığımız başvuruların diğerlerinin başarısız olduğu yerde başarılı olmasını sağlar.',
+    'metric-speed': '6 hafta', 'metric-speed-desc': 'Ortalama İşleme Hızı', 'metric-speed-detail': 'Stratejik hazırlık ve doğrudan makam ilişkileri onayınızı hızlandırır.',
+    'metric-languages': '12+', 'metric-languages-desc': 'Dil Desteği', 'metric-languages-detail': 'İngilizce, Almanca, Türkçe, Arapça, Rusça, Lehçe, Hintçe, Portekizce, Vietnamca ve daha fazlası.',
+    'our-difference': 'Bizim Farkımız', 'why-choose-title': 'Neden Global Wise Öne Çıkıyor',
+    'fast-execution': 'Hızlı Yürütme', 'fast-execution-desc': 'Makamlara doğrudan ilişkiler, önceden hazırlanan belge kontrol listeleri ve hızlandırılmış inceleme işlemleri, vizanızın daha hızlı hareket etmesini sağlar.',
+    'transparent-pricing': 'Şeffaf Fiyatlandırma', 'transparent-pricing-desc': 'Gizli ücret yok. Her maliyeti önceden açıklarız. Her zaman ne ödeğinizi ve neden ödediğinizi bilirsiniz.',
+    'data-driven': 'Veri Odaklı Strateji', 'data-driven-desc': 'Binlerce vakayı analiz ederiz, onay modellerini takip ederiz ve başvurunuzu otoriteler gerçekten istediğine uyarlarız.',
+    'personal-advisors': 'Kişisel Danışmanlar', 'personal-advisors-desc': 'Bir sohbet botı değil, gerçek bir kişi alırsınız. Bilgisayarınızı içten dışına kadar tanıyan, e-posta veya telefon ile ulaşılabilir olan biri.',
+    'licensed-regulated': 'Lisanslı & Düzenlenmiş', 'licensed-regulated-desc': 'Alman göç makamları tarafından sertifikalı. En yüksek yasal ve etik standartlar içinde faaliyet gösteririz.',
+    'holistic-support': 'Bütünsel Destek', 'holistic-support-desc': 'Viza stratejisinden iş aramasına, konut rehberliğine, dil koçluğuna — tüm yeniden yerleşme yolculuğunuzu destekleriz.',
+    'service-package': 'Tam Paket', 'whats-included-title': 'Her Hizmete Neler Dahil',
+    'profile-assessment': 'Profil Değerlendirmesi', 'profile-assessment-desc': 'Arka planınızın, niteliklerinizin ve hedeflerinizin en iyi viza yolunu belirlemek için derinlemesine incelemesi.',
+    'personalized-roadmap': 'Kişiselleştirilmiş Yol Haritası', 'personalized-roadmap-desc': 'Sizin özel durumunuz, zaman çizelgeniz ve hedeflerinize uyarlanmış adım adım strateji.',
+    'document-preparation': 'Belge Hazırlığı', 'document-preparation-desc': 'Tüm gerekli belgeleri hazırlarız, gözden geçiririz, çeviririz ve sertifikalandırırız — kusursuz sunumlar için.',
+    'authority-coordination': 'Makam Koordinasyonu', 'authority-coordination-desc': 'Büyükelçilikler ve makamlara doğrudan iletişim, ilerlemeyi takip etme ve istekleri hemen ele alma.',
+    'job-placement-support': 'İş Yerleştirme Desteği', 'job-placement-support-desc': 'Öncü işverenlerle bağlantılar, CV optimizasyonu, mülakat koçluğu ve maaş müzakere.',
+    'housing-assistance': 'Konut Yardımı', 'housing-assistance-desc': 'Seçilmiş apartman listeleri, kira başvuru desteği ve ev sahibi müzakere.',
+    'settlement-prep': 'Yerleşme Hazırlığı', 'settlement-prep-desc': 'Ön varış oryantasyonu, bankacılık kurulumu, kayıt rehberliği ve ilk hafta kontrol listeleri.',
+    'ongoing-support': 'Devam Eden Destek', 'ongoing-support-desc': 'Varıştan sonra bile, uzatmalar, sorular ve aile birleştirilmesi için güvenilir kişi kontağınız.'
   }
 };
 
