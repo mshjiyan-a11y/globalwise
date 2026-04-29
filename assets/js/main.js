@@ -67,7 +67,9 @@ const translations = {
     'continue': 'Continue', 'first-name': 'First Name', 'first-name-placeholder': 'Your first name', 'last-name': 'Last Name', 'last-name-placeholder': 'Your last name',
     'email-address': 'Email Address', 'email-placeholder': 'you@example.com', 'phone-optional': 'Phone (optional)', 'phone-placeholder': '+90 xxx xxx xxxx',
     'back': '← Back', 'youre-on-list': 'You\'re on the list!', 'advisor-reach-24h': 'One of our advisors will reach out within 24 hours to schedule your free consultation.',
-    'close': 'Close', 'popup-text': 'Speak with an advisor within 24 hours — no commitment, no cost.', 'book-call': 'Book My Free Call'
+    'close': 'Close', 'popup-text': 'Speak with an advisor within 24 hours — no commitment, no cost.', 'book-call': 'Book My Free Call',
+    'faq-label': 'Frequently Asked Questions', 'faq-title-1': 'Got Questions?', 'faq-title-2': 'We Have Answers',
+    'faq-tab-1': 'Visa & Process', 'faq-tab-2': 'Employment', 'faq-tab-3': 'Costs & Timeline', 'faq-tab-4': 'Documents', 'faq-tab-5': 'Settlement', 'faq-tab-6': 'Credentials'
   },
 
   de: {
@@ -133,7 +135,9 @@ const translations = {
     'continue': 'Weiter', 'first-name': 'Vorname', 'first-name-placeholder': 'Vorname', 'last-name': 'Nachname', 'last-name-placeholder': 'Nachname',
     'email-address': 'E-Mail-Adresse', 'email-placeholder': 'sie@beispiel.de', 'phone-optional': 'Telefon (optional)', 'phone-placeholder': '+49 xxx xxxxxxx',
     'back': '← Zurück', 'youre-on-list': 'Sie stehen auf der Liste!', 'advisor-reach-24h': 'Einer unserer Berater wird sich innerhalb von 24 Stunden bei Ihnen melden, um Ihre kostenlose Beratung zu planen.',
-    'close': 'Schließen', 'popup-text': 'Sprechen Sie innerhalb von 24 Stunden mit einem Berater — keine Verpflichtung, keine Kosten.', 'book-call': 'Buchen Sie meinen kostenlosen Anruf'
+    'close': 'Schließen', 'popup-text': 'Sprechen Sie innerhalb von 24 Stunden mit einem Berater — keine Verpflichtung, keine Kosten.', 'book-call': 'Buchen Sie meinen kostenlosen Anruf',
+    'faq-label': 'Häufig gestellte Fragen', 'faq-title-1': 'Haben Sie Fragen?', 'faq-title-2': 'Wir haben Antworten',
+    'faq-tab-1': 'Visum & Prozess', 'faq-tab-2': 'Beschäftigung', 'faq-tab-3': 'Kosten & Zeitplan', 'faq-tab-4': 'Dokumente', 'faq-tab-5': 'Ansiedlung', 'faq-tab-6': 'Qualifikationen'
   },
 
   tr: {
@@ -199,7 +203,9 @@ const translations = {
     'continue': 'Devam Et', 'first-name': 'Ad', 'first-name-placeholder': 'Adınız', 'last-name': 'Soyadı', 'last-name-placeholder': 'Soyadınız',
     'email-address': 'E-posta Adresi', 'email-placeholder': 'siz@ornek.com', 'phone-optional': 'Telefon (isteğe bağlı)', 'phone-placeholder': '+90 xxx xxx xxxx',
     'back': '← Geri', 'youre-on-list': 'Siz Listede Varsınız!', 'advisor-reach-24h': 'Danışmanlarımızdan biri 24 saat içinde sizinle iletişime geçecek ve ücretsiz danışmanızı programlayacaktır.',
-    'close': 'Kapat', 'popup-text': '24 saat içinde bir danışman ile konuşun — hiçbir yükümlülük, hiçbir maliyet.', 'book-call': 'Ücretsiz Aramamı Ayırt Et'
+    'close': 'Kapat', 'popup-text': '24 saat içinde bir danışman ile konuşun — hiçbir yükümlülük, hiçbir maliyet.', 'book-call': 'Ücretsiz Aramamı Ayırt Et',
+    'faq-label': 'Sık Sorulan Sorular', 'faq-title-1': 'Sorularınız mı var?', 'faq-title-2': 'Biz Cevaplarımız Var',
+    'faq-tab-1': 'Vize & Süreç', 'faq-tab-2': 'İstihdam', 'faq-tab-3': 'Maliyetler & Zaman Çizelgesi', 'faq-tab-4': 'Belgeler', 'faq-tab-5': 'Yerleşme', 'faq-tab-6': 'Yeterlik'
   }
 };
 
