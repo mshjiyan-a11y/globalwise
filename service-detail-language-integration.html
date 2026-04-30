@@ -1,2 +1,335 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><title>Language & Integration - Global Wise</title><link rel="preconnect" href="https://fonts.googleapis.com"/><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/><link rel="stylesheet" href="assets/css/style.css"/><link rel="stylesheet" href="assets/css/responsive.css"/></head><body>
-<script src="assets/js/shared-layout.js"></script><header class="site-header"><div class="header-inner"><a href="index.html" class="logo"><span class="logo-text">Global<span>Wise</span></span></a></div></header><main><section class="service-section"><div class="container"><h1>Language & Integration</h1><p>Language coaching and cultural integration support for successful settlement in Germany.</p><button class="btn-primary" onclick="openModal()">Learn More</button></div></section></main><footer><p>&copy; 2026 Global Wise.</p></footer><script src="assets/js/main.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="German language and cultural integration programs. Professional instruction, employment readiness and settlement success."/>
+  <title>German Language & Integration Services - Global Wise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link rel="stylesheet" href="assets/css/style.css"/>
+  <link rel="stylesheet" href="assets/css/responsive.css"/>
+  <link rel="stylesheet" href="assets/css/animations.css"/>
+  <style>
+    :root {
+      --color-primary: #2563eb;
+      --color-secondary: #7c3aed;
+      --color-accent: #06b6d4;
+      --color-dark: #1e293b;
+      --color-light: #f8fafc;
+      --color-border: #e2e8f0;
+    }
+    .service-hero { background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%); color: white; padding: 5rem 2rem; min-height: 60vh; display: flex; align-items: center; position: relative; overflow: hidden; }
+    .service-hero::before { content: ''; position: absolute; top: -50%; right: -20%; width: 500px; height: 500px; background: rgba(255, 255, 255, 0.1); border-radius: 50%; animation: float 8s ease-in-out infinite; }
+    @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(30px); } }
+    .service-hero-content { max-width: 900px; margin: 0 auto; position: relative; z-index: 2; text-align: center; }
+    .service-hero-content h1 { font-size: 3rem; font-weight: 600; margin-bottom: 1rem; line-height: 1.2; }
+    .service-hero-content p { font-size: 1.25rem; margin-bottom: 2rem; opacity: 0.95; line-height: 1.6; }
+    .breadcrumb { display: flex; justify-content: center; gap: 0.5rem; margin-bottom: 1rem; opacity: 0.9; font-size: 0.95rem; }
+    .section-pad { padding: 6rem 2rem; }
+    .section-content { max-width: 1200px; margin: 0 auto; }
+    .section-title { font-size: 2.5rem; font-weight: 600; color: var(--color-dark); margin-bottom: 1rem; text-align: center; }
+    .section-subtitle { text-align: center; color: #64748b; font-size: 1.1rem; max-width: 600px; margin: 0 auto 3rem; }
+    .section-overview { background: var(--color-light); }
+    .overview-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 3rem; }
+    .overview-card { background: white; padding: 2rem; border-radius: 1.5rem; border: 1px solid var(--color-border); box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05); transition: all 0.3s ease; }
+    .overview-card:hover { box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); transform: translateY(-5px); }
+    .overview-card h3 { font-size: 1.3rem; margin-bottom: 0.5rem; color: var(--color-dark); }
+    .section-benefits { background: white; }
+    .benefits-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2.5rem; margin-top: 3rem; }
+    .benefit-card { text-align: center; padding: 2.5rem 2rem; background: #f8fafc; border-radius: 1.5rem; border: 2px solid transparent; transition: all 0.3s ease; }
+    .benefit-card:hover { border-color: var(--color-primary); background: white; box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); }
+    .benefit-icon { font-size: 2.5rem; margin-bottom: 1rem; color: white; width: 80px; height: 80px; background: linear-gradient(135deg, var(--color-primary), var(--color-secondary)); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-left: auto; margin-right: auto; animation: iconPulse 2s ease-in-out infinite; }
+    @keyframes iconPulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
+    .benefit-card h3 { font-size: 1.2rem; margin-bottom: 0.5rem; color: var(--color-dark); font-weight: 600; }
+    .benefit-card p { color: #64748b; font-size: 0.9rem; line-height: 1.6; }
+    .section-process { background: var(--color-light); }
+    .process-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 3rem; }
+    .process-step { background: white; padding: 2rem; border-radius: 1.5rem; border: 1px solid var(--color-border); text-align: center; transition: all 0.3s ease; }
+    .process-step:hover { box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); transform: translateY(-8px); border-color: var(--color-primary); }
+    .step-number { display: inline-flex; align-items: center; justify-content: center; width: 60px; height: 60px; background: linear-gradient(135deg, var(--color-primary), var(--color-secondary)); color: white; border-radius: 50%; font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; }
+    .process-step h3 { font-size: 1.2rem; margin-bottom: 0.5rem; color: var(--color-dark); }
+    .process-step p { color: #64748b; font-size: 0.9rem; line-height: 1.6; }
+    .section-faq { background: var(--color-light); }
+    .faq-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 3rem; }
+    .faq-item { background: white; border: 1px solid var(--color-border); border-radius: 1.5rem; overflow: hidden; transition: all 0.3s ease; }
+    .faq-item:hover { box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); border-color: var(--color-primary); }
+    .faq-question { padding: 1.5rem; background: #f8fafc; cursor: pointer; font-weight: 600; color: var(--color-dark); display: flex; justify-content: space-between; align-items: center; }
+    .faq-question:hover { background: var(--color-light); }
+    .faq-icon { font-size: 1.5rem; color: var(--color-primary); transition: transform 0.3s ease; }
+    .faq-item.active .faq-icon { transform: rotate(180deg); }
+    .faq-answer { padding: 1.5rem; color: #64748b; line-height: 1.7; max-height: 0; overflow: hidden; transition: max-height 0.3s ease; background: white; }
+    .faq-item.active .faq-answer { max-height: 500px; }
+    .section-whatsapp { background: linear-gradient(135deg, #25d366 0%, #20a856 100%); padding: 4rem 2rem; color: white; text-align: center; margin: 4rem 0; }
+    .whatsapp-content { max-width: 600px; margin: 0 auto; }
+    .whatsapp-icon { font-size: 3rem; margin-bottom: 1rem; }
+    .whatsapp-content h2 { font-size: 2rem; margin-bottom: 1rem; }
+    .whatsapp-content p { font-size: 1.1rem; margin-bottom: 2rem; opacity: 0.95; }
+    .btn-whatsapp { display: inline-flex; align-items: center; gap: 0.75rem; background: white; color: #25d366; padding: 1rem 2.5rem; border-radius: 1rem; font-weight: 600; text-decoration: none; transition: all 0.3s ease; border: none; cursor: pointer; font-size: 1rem; }
+    .btn-whatsapp:hover { transform: scale(1.05); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); }
+    .section-form { background: white; }
+    .form-container { max-width: 700px; margin: 0 auto; background: #f8fafc; padding: 3rem; border-radius: 1.5rem; border: 1px solid var(--color-border); }
+    .form-group { margin-bottom: 1.5rem; }
+    .form-group label { display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--color-dark); font-size: 0.9rem; }
+    .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 0.75rem 1rem; border: 1px solid var(--color-border); border-radius: 0.5rem; font-size: 0.95rem; transition: all 0.3s ease; background: white; color: var(--color-dark); font-family: inherit; }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: var(--color-primary); box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1); }
+    .form-group textarea { resize: vertical; min-height: 120px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+    .btn-submit { background: linear-gradient(135deg, var(--color-primary), var(--color-secondary)); color: white; padding: 1rem 3rem; border: none; border-radius: 1rem; font-weight: 600; font-size: 1rem; cursor: pointer; transition: all 0.3s ease; width: 100%; }
+    .btn-submit:hover { transform: translateY(-2px); box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); }
+    .section-final-cta { background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%); color: white; padding: 5rem 2rem; text-align: center; }
+    .final-cta-content { max-width: 700px; margin: 0 auto; }
+    .final-cta-content h2 { font-size: 2.5rem; margin-bottom: 1rem; }
+    .final-cta-content p { font-size: 1.2rem; margin-bottom: 2rem; opacity: 0.95; }
+    .cta-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+    .btn-primary { background: white; color: var(--color-primary); padding: 1rem 2.5rem; border-radius: 1rem; text-decoration: none; font-weight: 600; transition: all 0.3s ease; border: 2px solid white; cursor: pointer; font-size: 1rem; }
+    .btn-primary:hover { transform: scale(1.05); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); }
+    .btn-secondary { background: transparent; color: white; padding: 1rem 2.5rem; border-radius: 1rem; text-decoration: none; font-weight: 600; transition: all 0.3s ease; border: 2px solid white; cursor: pointer; font-size: 1rem; }
+    .btn-secondary:hover { background: white; color: var(--color-primary); }
+    @media (max-width: 768px) { .service-hero-content h1 { font-size: 2rem; } .service-hero-content p { font-size: 1rem; } .section-title { font-size: 1.8rem; } .form-row { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+<script src="assets/js/shared-layout.js"></script>
+
+<main>
+  <section class="service-hero">
+    <div class="service-hero-content">
+      <div class="breadcrumb">
+        <a href="services.html" style="color: rgba(255,255,255,0.8);">Services</a>
+        <span>/</span>
+        <strong>Language & Integration</strong>
+      </div>
+      <h1>German Language & Cultural Integration Programs</h1>
+      <p>Master German language while learning German culture, workplace norms and settlement success. Accelerated learning with job-ready credentials.</p>
+      <div class="cta-buttons" style="justify-content: center; gap: 1rem; margin-top: 2rem;">
+        <button class="btn-primary" onclick="document.querySelector('.section-form').scrollIntoView({behavior: 'smooth'});">Enroll Now</button>
+        <a href="contact.html" class="btn-secondary">Get Course Info</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-overview section-pad">
+    <div class="section-content">
+      <h2 class="section-title">Complete Language & Integration Solutions</h2>
+      <p class="section-subtitle">Learning German goes beyond grammar — it's about understanding culture, workplace dynamics and building a life in Germany.</p>
+      <div class="overview-grid">
+        <div class="overview-card reveal">
+          <h3><i class="fas fa-graduation-cap" style="color: var(--color-primary); margin-right: 0.5rem;"></i>Certified Instructors</h3>
+          <p>Native German speakers and certified language professionals with experience teaching professionals from 50+ countries.</p>
+        </div>
+        <div class="overview-card reveal">
+          <h3><i class="fas fa-globe" style="color: var(--color-primary); margin-right: 0.5rem;"></i>Cultural Integration</h3>
+          <p>Beyond language — learn workplace culture, business etiquette, social norms and settlement best practices.</p>
+        </div>
+        <div class="overview-card reveal">
+          <h3><i class="fas fa-certificate" style="color: var(--color-primary); margin-right: 0.5rem;"></i>Recognized Certifications</h3>
+          <p>Goethe-Institut certified levels (A1-C2) that employers and universities recognize globally.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-benefits section-pad">
+    <div class="section-content">
+      <h2 class="section-title">Why Choose Our Language Programs</h2>
+      <p class="section-subtitle">Accelerated, practical German for career and life success</p>
+      <div class="benefits-grid">
+        <div class="benefit-card reveal">
+          <div class="benefit-icon"><i class="fas fa-bolt"></i></div>
+          <h3>Intensive Courses</h3>
+          <p>A1 to B2 in 6 months with daily classes, conversation practice and cultural immersion.</p>
+        </div>
+        <div class="benefit-card reveal">
+          <div class="benefit-icon"><i class="fas fa-briefcase"></i></div>
+          <h3>Professional German</h3>
+          <p>Specialized business vocabulary, email writing, presentations and workplace communication.</p>
+        </div>
+        <div class="benefit-card reveal">
+          <div class="benefit-icon"><i class="fas fa-users"></i></div>
+          <h3>Small Group Classes</h3>
+          <p>Maximum 8 students per class ensuring personalized attention and practice opportunities.</p>
+        </div>
+        <div class="benefit-card reveal">
+          <div class="benefit-icon"><i class="fas fa-home"></i></div>
+          <h3>Settlement Support</h3>
+          <p>Learn practical life skills — banking, housing, healthcare, public services navigation.</p>
+        </div>
+        <div class="benefit-card reveal">
+          <div class="benefit-icon"><i class="fas fa-mobile-alt"></i></div>
+          <h3>Flexible Learning</h3>
+          <p>Online, in-person, or hybrid options fitting your schedule and pace.</p>
+        </div>
+        <div class="benefit-card reveal">
+          <div class="benefit-icon"><i class="fas fa-chart-line"></i></div>
+          <h3>Career Advancement</h3>
+          <p>German language opens doors to better jobs and advancement in German companies.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-process section-pad">
+    <div class="section-content">
+      <h2 class="section-title">Our Language Level Programs</h2>
+      <p class="section-subtitle">From complete beginner to professional fluency</p>
+      <div class="process-grid">
+        <div class="process-step reveal">
+          <div class="step-number">A</div>
+          <h3>Elementary (A1-A2)</h3>
+          <p>Basic conversation, daily vocabulary, fundamental grammar. 120-150 hours to reach conversational basics.</p>
+        </div>
+        <div class="process-step reveal">
+          <div class="step-number">B</div>
+          <h3>Intermediate (B1-B2)</h3>
+          <p>Work-ready German, complex conversations, professional writing and cultural understanding.</p>
+        </div>
+        <div class="process-step reveal">
+          <div class="step-number">C</div>
+          <h3>Advanced (C1-C2)</h3>
+          <p>Professional mastery, technical vocabulary, academic German and cultural fluency.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-faq section-pad">
+    <div class="section-content">
+      <h2 class="section-title">Language Learning Questions</h2>
+      <p class="section-subtitle">Get answers about our programs and methodology</p>
+      <div class="faq-grid">
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            <span>How long to reach B1 level (job requirement)?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">Most professionals reach B1 in 4-6 months with intensive study. We accelerate learning through immersion techniques and practical scenarios.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            <span>Can I learn German online?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">Yes. We offer fully online courses with live instructors, interactive exercises and real conversation practice via video.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            <span>What if I have no German background?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">Perfect. Our A1 courses start completely from scratch, assuming zero prior knowledge. Beginners progress quickly in supportive environments.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            <span>Will employers recognize my certificate?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">Absolutely. Our Goethe-Institut certified levels are globally recognized by German employers and educational institutions.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            <span>Do you have cultural integration modules?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">Yes. Every course includes German workplace culture, etiquette, social customs and practical settlement information.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            <span>What is the class schedule?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">Options include morning (9am-1pm), evening (6pm-10pm), weekend and intensive daily schedules. Choose what fits your work.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-whatsapp">
+    <div class="whatsapp-content">
+      <div class="whatsapp-icon"><i class="fab fa-whatsapp"></i></div>
+      <h2>Quick Questions? Message on WhatsApp</h2>
+      <p>Get instant answers about language programs, levels, and start dates. Available in English, German, Turkish, and more.</p>
+      <a href="https://wa.me/491234567890?text=Hello%20Global%20Wise" target="_blank" class="btn-whatsapp">
+        <i class="fab fa-whatsapp"></i>
+        Message on WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <section class="section-form section-pad" id="application-form">
+    <div class="section-content">
+      <h2 class="section-title">Enroll in German Language Program</h2>
+      <p class="section-subtitle">Start your language journey. We'll contact you within 24 hours.</p>
+      <div class="form-container">
+        <form onsubmit="handleFormSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label>First Name</label>
+              <input type="text" placeholder="Your first name" required/>
+            </div>
+            <div class="form-group">
+              <label>Last Name</label>
+              <input type="text" placeholder="Your last name" required/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="you@example.com" required/>
+          </div>
+          <div class="form-group">
+            <label>Phone</label>
+            <input type="tel" placeholder="+49 xxx xxx xxxx"/>
+          </div>
+          <div class="form-group">
+            <label>Current German Level</label>
+            <select required>
+              <option value="">Select your level...</option>
+              <option value="none">No German (Complete Beginner)</option>
+              <option value="a1">Basic (A1)</option>
+              <option value="a2">Elementary (A2)</option>
+              <option value="b1">Intermediate (B1)</option>
+              <option value="b2">Upper Intermediate (B2)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Course Format Preference</label>
+            <select required>
+              <option value="">Select format...</option>
+              <option value="intensive">Intensive (Daily - 20 hrs/week)</option>
+              <option value="standard">Standard (3-4 days/week)</option>
+              <option value="evening">Evening (3 evenings/week)</option>
+              <option value="online">Online (Flexible)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Why are you learning German?</label>
+            <textarea placeholder="Career, relocation, family, personal..."></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Request Course Information</button>
+          <p style="text-align: center; color: #64748b; font-size: 0.85rem; margin-top: 1rem;">By submitting this form, you agree to our privacy policy. An instructor will contact you within 24 hours.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-final-cta">
+    <div class="final-cta-content">
+      <h2>Master German. Master Your Future in Germany.</h2>
+      <p>Fluent German is the key to better jobs, integration and success in Germany. Start learning today.</p>
+      <div class="cta-buttons">
+        <a href="#application-form" class="btn-primary">Enroll Now</a>
+        <a href="contact.html" class="btn-secondary">Contact Us</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="assets/js/main.js"></script>
+<script>
+function toggleFaq(element) { element.parentElement.classList.toggle('active'); }
+function handleFormSubmit(e) { e.preventDefault(); alert('Thank you for your interest! An advisor will contact you within 24 hours.'); }
+</script>
+</body>
+</html>
