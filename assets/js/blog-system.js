@@ -279,14 +279,17 @@ const blogSystem = new BlogSystem();
 // Load posts on page load
 document.addEventListener('DOMContentLoaded', async function() {
   await blogSystem.loadPosts();
+  console.log('🚀 BlogSystem initialized with', blogSystem.posts.length, 'posts');
   
   // Initialize blog list page if we're on blog.html
   if (document.querySelector('.blog-list-section')) {
+    console.log('📝 Blog list page detected');
     initBlogListPage();
   }
   
   // Initialize blog post page if we're on blog-post.html
   if (document.querySelector('.blog-post-container')) {
+    console.log('📖 Blog post page detected');
     initBlogPostPage();
   }
 });
@@ -294,40 +297,17 @@ document.addEventListener('DOMContentLoaded', async function() {
 // Initialize blog list page
 function initBlogListPage() {
   const filterButtons = document.querySelectorAll('[data-filter]');
-  const blogGrid = document.querySelector('.blog-grid-equal');
+  const blogCards = document.querySelectorAll('[data-category]');
   
-  console.log('initBlogListPage called');
-  console.log('blogSystem.posts:', blogSystem.posts);
-  console.log('blogGrid element:', blogGrid);
+  console.log('✅ Filter buttons found:', filterButtons.length);
+  console.log('✅ Blog cards found:', blogCards.length);
   
-  // Initialize: Show all posts on page load
-  if (blogGrid && blogSystem.posts.length > 0) {
-    const html = blogSystem.renderBlogCards(blogSystem.posts);
-    console.log('Rendering HTML:', html.substring(0, 200));
-    blogGrid.innerHTML = html;
-    console.log('Initial grid innerHTML set. Grid HTML now:', blogGrid.innerHTML.substring(0, 100));
-    console.log('Grid children count:', blogGrid.children.length);
-  } else {
-    console.log('blogGrid not found or no posts');
-  }
-  
-  // Set "All Topics" button as active by default
-  const allButton = document.querySelector('[data-filter="all"]');
-  if (allButton) {
-    allButton.classList.add('active');
-    allButton.style.background = 'var(--blue-deep)';
-    allButton.style.color = '#fff';
-    allButton.style.borderColor = 'var(--blue-deep)';
-  }
-  
+  // Add click handlers to all filter buttons
   filterButtons.forEach(button => {
     button.addEventListener('click', function(e) {
       e.preventDefault();
       const filterValue = this.getAttribute('data-filter');
-      console.log('Filter clicked:', filterValue);
-      console.log('Available posts:', blogSystem.posts.length);
-      
-      blogSystem.currentFilter = filterValue;
+      console.log('🔵 Filter clicked:', filterValue);
       
       // Update active button styling
       filterButtons.forEach(btn => {
@@ -342,20 +322,29 @@ function initBlogListPage() {
       this.style.color = '#fff';
       this.style.borderColor = 'var(--blue-deep)';
       
-      // Filter and render posts
-      const filteredPosts = blogSystem.getPostsByCategory(filterValue);
-      console.log('Filtered posts count:', filteredPosts.length);
-      console.log('Filtered posts:', filteredPosts);
-      
-      if (blogGrid) {
-        const html = blogSystem.renderBlogCards(filteredPosts);
-        console.log('Rendering filtered HTML:', html.substring(0, 200));
-        blogGrid.innerHTML = html;
-        console.log('Grid innerHTML set. Grid HTML now:', blogGrid.innerHTML.substring(0, 100));
-        console.log('Grid children count:', blogGrid.children.length);
-      }
+      // Show/hide cards based on category
+      let visibleCount = 0;
+      blogCards.forEach(card => {
+        const cardCategory = card.getAttribute('data-category');
+        if (filterValue === 'all' || cardCategory === filterValue) {
+          card.style.display = 'block';
+          visibleCount++;
+        } else {
+          card.style.display = 'none';
+        }
+      });
+      console.log('📊 Visible cards:', visibleCount);
     });
   });
+  
+  // Set All Topics as active on load
+  const allButton = filterButtons[0];
+  if (allButton) {
+    allButton.classList.add('active');
+    allButton.style.background = 'var(--blue-deep)';
+    allButton.style.color = '#fff';
+    allButton.style.borderColor = 'var(--blue-deep)';
+  }
 }
 
 // Initialize blog post page (single post view)
