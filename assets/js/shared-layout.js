@@ -29,74 +29,74 @@ const TOP_BAR_HTML = `<!-- ═══ TOP BAR ═══════════�
   </div>
 </div>`;
 
-// HEADER HTML
-const HEADER_HTML = `<!-- ═══ HEADER ═══════════════════════════════════════════ -->
+// HEADER HTML (will be dynamically updated with base path)
+const HEADER_HTML_TEMPLATE = `<!-- ═══ HEADER ═══════════════════════════════════════════ -->
 <header class="site-header" id="site-header">
   <div class="header-inner">
-    <a href="index.html" class="logo">
+    <a href="{BASE}index.html" class="logo">
       <div class="logo-mark">
         <svg fill="none" stroke="#ffffff" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M8 12h8M12 8v8"/></svg>
       </div>
       <span class="logo-text">Global<span>Wise</span></span>
     </a>
     <nav id="main-nav">
-      <a href="index.html" class="nav-link" id="nav-home">Home</a>
-      <a href="about.html" class="nav-link" id="nav-about">About</a>
+      <a href="{BASE}index.html" class="nav-link" id="nav-home">Home</a>
+      <a href="{BASE}about.html" class="nav-link" id="nav-about">About</a>
       <div class="nav-services-wrapper">
-        <a href="services.html" class="nav-link" id="nav-services">Services <i class="fas fa-chevron-down"></i></a>
+        <a href="{BASE}services.html" class="nav-link" id="nav-services">Services <i class="fas fa-chevron-down"></i></a>
         <div class="mega-menu">
           <div class="mega-menu-grid">
-            <a href="service-detail-visa-residence.html" class="service-card">
+            <a href="{BASE}service-detail-visa-residence.html" class="service-card">
               <img src="assets/img/almanya-galeri/153.jpg" alt="Visa & Residence" class="service-card-image">
               <div class="service-card-title">Visa & Residence</div>
               <div class="service-card-desc">German visas and residence permits</div>
             </a>
-            <a href="service-detail-eu-blue-card.html" class="service-card">
-              <img src="assets/img/almanya-galeri/20900.jpg" alt="EU Blue Card" class="service-card-image">
+            <a href="{BASE}service-detail-eu-blue-card.html" class="service-card">
+              <img src="{BASE}assets/img/almanya-galeri/20900.jpg" alt="EU Blue Card" class="service-card-image">
               <div class="service-card-title">EU Blue Card</div>
               <div class="service-card-desc">Skilled worker immigration</div>
             </a>
-            <a href="service-detail-job-placement.html" class="service-card">
-              <img src="assets/img/almanya-galeri/20916%20(1).jpg" alt="Job Placement" class="service-card-image">
+            <a href="{BASE}service-detail-job-placement.html" class="service-card">
+              <img src="{BASE}assets/img/almanya-galeri/20916%20(1).jpg" alt="Job Placement" class="service-card-image">
               <div class="service-card-title">Job Placement</div>
               <div class="service-card-desc">Career and employment services</div>
             </a>
-            <a href="service-detail-skilled-immigration.html" class="service-card">
-              <img src="assets/img/almanya-galeri/20916%20(2).jpg" alt="Skilled Immigration" class="service-card-image">
+            <a href="{BASE}service-detail-skilled-immigration.html" class="service-card">
+              <img src="{BASE}assets/img/almanya-galeri/20916%20(2).jpg" alt="Skilled Immigration" class="service-card-image">
               <div class="service-card-title">Skilled Immigration</div>
               <div class="service-card-desc">Professional relocation programs</div>
             </a>
-            <a href="service-detail-family-reunification.html" class="service-card">
-              <img src="assets/img/almanya-galeri/20919.jpg" alt="Family Reunification" class="service-card-image">
+            <a href="{BASE}service-detail-family-reunification.html" class="service-card">
+              <img src="{BASE}assets/img/almanya-galeri/20919.jpg" alt="Family Reunification" class="service-card-image">
               <div class="service-card-title">Family Reunification</div>
               <div class="service-card-desc">Bring your family together</div>
             </a>
-            <a href="service-detail-permanent-residency.html" class="service-card">
-              <img src="assets/img/almanya-galeri/2149373947.jpg" alt="Permanent Residency" class="service-card-image">
+            <a href="{BASE}service-detail-permanent-residency.html" class="service-card">
+              <img src="{BASE}assets/img/almanya-galeri/2149373947.jpg" alt="Permanent Residency" class="service-card-image">
               <div class="service-card-title">Permanent Residency</div>
               <div class="service-card-desc">Long-term residency solutions</div>
             </a>
-            <a href="service-detail-qualification-recognition.html" class="service-card">
-              <img src="assets/img/almanya-galeri/2149512371.jpg" alt="Qualification Recognition" class="service-card-image">
+            <a href="{BASE}service-detail-qualification-recognition.html" class="service-card">
+              <img src="{BASE}assets/img/almanya-galeri/2149512371.jpg" alt="Qualification Recognition" class="service-card-image">
               <div class="service-card-title">Qualification Recognition</div>
               <div class="service-card-desc">Credential validation services</div>
             </a>
-            <a href="service-detail-language-integration.html" class="service-card">
-              <img src="assets/img/almanya-galeri/2151525849.jpg" alt="Language & Integration" class="service-card-image">
+            <a href="{BASE}service-detail-language-integration.html" class="service-card">
+              <img src="{BASE}assets/img/almanya-galeri/2151525849.jpg" alt="Language & Integration" class="service-card-image">
               <div class="service-card-title">Language & Integration</div>
               <div class="service-card-desc">German language programs</div>
             </a>
-            <a href="service-detail-housing-relocation.html" class="service-card">
-              <img src="assets/img/almanya-galeri/2640.jpg" alt="Housing & Relocation" class="service-card-image">
+            <a href="{BASE}service-detail-housing-relocation.html" class="service-card">
+              <img src="{BASE}assets/img/almanya-galeri/2640.jpg" alt="Housing & Relocation" class="service-card-image">
               <div class="service-card-title">Housing & Relocation</div>
               <div class="service-card-desc">Find your perfect home</div>
             </a>
           </div>
         </div>
       </div>
-      <a href="blog.html" class="nav-link" id="nav-blog">Blog</a>
-      <a href="contact.html" class="nav-link" id="nav-contact">Contact</a>
-      <a href="application.html" class="nav-apply">Apply Now</a>
+      <a href="{BASE}blog.html" class="nav-link" id="nav-blog">Blog</a>
+      <a href="{BASE}contact.html" class="nav-link" id="nav-contact">Contact</a>
+      <a href="{BASE}application.html" class="nav-apply">Apply Now</a>
     </nav>
     <div class="hamburger" id="hamburger" onclick="toggleMobileNav()">
       <span></span><span></span><span></span>
@@ -104,8 +104,8 @@ const HEADER_HTML = `<!-- ═══ HEADER ════════════�
   </div>
 </header>`;
 
-// FOOTER HTML
-const FOOTER_HTML = `<!-- ═══ FOOTER ════════════════════════════════════════════ -->
+// FOOTER HTML (will be dynamically updated with base path)
+const FOOTER_HTML_TEMPLATE = `<!-- ═══ FOOTER ════════════════════════════════════════════ -->
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
@@ -117,8 +117,8 @@ const FOOTER_HTML = `<!-- ═══ FOOTER ════════════�
         <div class="footer-contact-item"><i class="fas fa-phone"></i><span class="footer-contact-text">0545 663 64 99</span></div>
         <div class="footer-social-links"><a href="https://www.linkedin.com/company/globalwise-immigration/" class="footer-social-link" title="LinkedIn"><i class="fab fa-linkedin"></i></a><a href="https://www.facebook.com/globalwise.germany/" class="footer-social-link" title="Facebook"><i class="fab fa-facebook"></i></a><a href="https://twitter.com/globalwise_de" class="footer-social-link" title="Twitter"><i class="fab fa-twitter"></i></a><a href="https://www.instagram.com/globalwisecom/" class="footer-social-link" title="Instagram"><i class="fab fa-instagram"></i></a><a href="mailto:info@globalwise.com" class="footer-social-link" title="Email"><i class="fas fa-envelope"></i></a></div>
       </div>
-      <div><div class="footer-col-title">Services</div><ul class="footer-links"><li><a href="service-detail-visa-residence.html">Visa & Residence</a></li><li><a href="service-detail-job-placement.html">Job Placement</a></li><li><a href="service-detail-eu-blue-card.html">EU Blue Card</a></li><li><a href="service-detail-family-reunification.html">Family Reunification</a></li><li><a href="service-detail-qualification-recognition.html">Qualification Recognition</a></li><li><a href="service-detail-language-integration.html">Language & Integration</a></li></ul></div>
-      <div><div class="footer-col-title">Company</div><ul class="footer-links"><li><a href="about.html">About Us</a></li><li><a href="blog.html">Blog & Guides</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><div class="footer-col-title">Services</div><ul class="footer-links"><li><a href="{BASE}service-detail-visa-residence.html">Visa & Residence</a></li><li><a href="{BASE}service-detail-job-placement.html">Job Placement</a></li><li><a href="{BASE}service-detail-eu-blue-card.html">EU Blue Card</a></li><li><a href="{BASE}service-detail-family-reunification.html">Family Reunification</a></li><li><a href="{BASE}service-detail-qualification-recognition.html">Qualification Recognition</a></li><li><a href="{BASE}service-detail-language-integration.html">Language & Integration</a></li></ul></div>
+      <div><div class="footer-col-title">Company</div><ul class="footer-links"><li><a href="{BASE}about.html">About Us</a></li><li><a href="{BASE}blog.html">Blog & Guides</a></li><li><a href="{BASE}faq.html">FAQ</a></li><li><a href="{BASE}contact.html">Contact</a></li></ul></div>
       <div class="footer-newsletter"><div class="footer-col-title">Stay Updated</div><p>Immigration news, policy changes and tips — delivered monthly. No spam.</p><div class="newsletter-form"><input type="email" class="newsletter-input" placeholder="Your email" maxlength="254" pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"/><button class="newsletter-btn">Join</button></div></div>
     </div>
     <div class="footer-badges">
@@ -171,9 +171,30 @@ const FOOTER_HTML = `<!-- ═══ FOOTER ════════════�
         Made for Germany
       </div>
     </div>
-    <div class="footer-bottom"><div class="footer-copy">© 2025 Global Wise GmbH. All rights reserved.</div><div class="footer-legal"><a href="imprint.html">Imprint</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div></div>
+    <div class="footer-bottom"><div class="footer-copy">© 2025 Global Wise GmbH. All rights reserved.</div><div class="footer-legal"><a href="{BASE}imprint.html">Imprint</a><a href="{BASE}privacy.html">Privacy</a><a href="{BASE}terms.html">Terms</a></div></div>
   </div>
 </footer>`;
+
+/**
+ * GET BASE PATH - Detects directory depth and returns proper relative path
+ * Examples: 
+ * - /index.html returns ""
+ * - /visa-guide/job-seeker-visa-germany.html returns "../"
+ * - /some/deep/path/page.html returns "../../"
+ */
+function getBasePath() {
+  const pathParts = window.location.pathname.split('/').filter(p => p && p !== window.location.hostname);
+  const depth = pathParts.length - 1; // -1 because last part is the filename
+  return depth > 0 ? Array(depth + 1).join('../') : '';
+}
+
+/**
+ * REPLACE BASE PATHS - Replaces {BASE} placeholder with actual relative path
+ */
+function replaceBasePaths(html) {
+  const basePath = getBasePath();
+  return html.replace(/{BASE}/g, basePath);
+}
 
 /**
  * INJECT LAYOUT - Call this at the beginning of body
@@ -201,16 +222,20 @@ function injectSharedLayout() {
     oldTopBar.remove();
   }
 
+  // Replace {BASE} placeholders with actual paths
+  const headerHTML = replaceBasePaths(HEADER_HTML_TEMPLATE);
+  const footerHTML = replaceBasePaths(FOOTER_HTML_TEMPLATE);
+
   // Insert top bar and header at the very beginning of body
   const skipLink = document.querySelector('.skip-to-main');
   if (skipLink && skipLink.nextElementSibling) {
-    skipLink.insertAdjacentHTML('afterend', TOP_BAR_HTML + HEADER_HTML);
+    skipLink.insertAdjacentHTML('afterend', TOP_BAR_HTML + headerHTML);
   } else {
-    document.body.insertAdjacentHTML('afterbegin', TOP_BAR_HTML + HEADER_HTML);
+    document.body.insertAdjacentHTML('afterbegin', TOP_BAR_HTML + headerHTML);
   }
 
   // Insert footer before closing body tag
-  document.body.insertAdjacentHTML('beforeend', FOOTER_HTML);
+  document.body.insertAdjacentHTML('beforeend', footerHTML);
 
   // Highlight current page in navigation
   highlightCurrentNav();
@@ -252,8 +277,13 @@ function highlightCurrentNav() {
     }
   }
 
-  // For blog/FAQ pages
-  if (currentPage.includes('blog') || currentPage.includes('faq')) {
+  // For blog pages and blog post pages (any page in subdirectories pointing to blog)
+  if (currentPage.includes('blog') || currentPage.includes('faq') || 
+      window.location.pathname.includes('/visa-guide/') || 
+      window.location.pathname.includes('/career/') || 
+      window.location.pathname.includes('/settlement/') || 
+      window.location.pathname.includes('/integration/') || 
+      window.location.pathname.includes('/law-update/')) {
     const blogLink = document.querySelector('#nav-blog');
     if (blogLink) {
       blogLink.classList.add('active');
