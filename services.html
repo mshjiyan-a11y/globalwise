@@ -81,13 +81,9 @@
   
 <body>
 <script src="assets/js/shared-layout.js"></script>
-<!-- Skip to main content link -->
-<a href="#main-content" class="skip-to-main" style="position:absolute;top:-40px;left:0;background:#002E6B;color:#fff;padding:8px 16px;text-decoration:none;font-size:12px;z-index:99999">Skip to main content</a>
-<script>document.querySelector('.skip-to-main').addEventListener('focus', function() { this.style.top = '0'; }); document.querySelector('.skip-to-main').addEventListener('blur', function() { this.style.top = '-40px'; }); </script>
 
-
-<!-- ═══ HEADER ═══════════════════════════════════════════ -->
-<header class="site-header" id="site-header">
+<!-- ═══ PAGE CONTENT ═════════════════════════════════════ -->
+<main id="main-content">
   <div class="header-inner">
     <a href="index.html" class="logo"><div class="logo-mark"><svg fill="none" stroke="#ffffff" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M8 12h8M12 8v8"/></svg></div><span class="logo-text">Global<span>Wise</span></span></a>
     <nav id="main-nav">
@@ -245,25 +241,6 @@
     <div class="footer-bottom"><div class="footer-copy">© 2025 Global Wise GmbH. All rights reserved.</div><div class="footer-legal"><a href="#">Imprint</a><a href="#">Privacy Policy</a><a href="#">Cookie Settings</a></div></div>
   </div>
 </footer>
-
-<div class="agents-widget">
-  <div class="agent-bubble" onclick="openModal()"><div class="agent-avatar agent-online"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&q=80&fit=crop&crop=face" alt="Ayşegül"/ loading="lazy"></div><div class="agent-info"><div class="agent-name">Ayşegül</div><div class="agent-role">Visa Consultant</div></div></div>
-  <div class="agent-bubble" onclick="openModal()"><div class="agent-avatar agent-online"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=100&q=80&fit=crop&crop=face" alt="Daniel"/ loading="lazy"></div><div class="agent-info"><div class="agent-name">Daniel</div><div class="agent-role">Career Advisor</div></div></div>
-</div>
-<div class="smart-popup" id="smart-popup"><button class="smart-popup-close" onclick="closeSmartPopup()"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12"/></svg></button><div class="smart-popup-icon"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg></div><div class="smart-popup-title">Free Consultation Available Today</div><p class="smart-popup-text">Speak with an advisor within 24 hours — no commitment, no cost.</p><button class="smart-popup-btn" onclick="closeSmartPopup(); openModal();">Book My Free Call</button></div>
-<div class="modal-overlay" id="modal-overlay" onclick="handleOverlayClick(event)"><div class="modal"><div class="modal-header"><button class="modal-close" onclick="closeModal()"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12"/></svg></button><div class="modal-step-indicator"><div class="modal-step-dot active" id="dot-1"></div><div class="modal-step-dot" id="dot-2"></div><div class="modal-step-dot" id="dot-3"></div></div><div class="modal-title" id="modal-title" data-i18n="find-pathway">Let's find your pathway</div><div class="modal-subtitle" id="modal-subtitle" data-i18n="pathway-subtitle">Tell us a little about your situation — it takes 60 seconds.</div></div><div class="modal-body"><div class="step-content active" id="step-1"><div class="form-group"><label class="form-label" data-i18n="goal-germany">What is your goal in Germany?</label><select class="form-select"><option value="" data-i18n="select-goal">Select your goal</option><option data-i18n="goal-employment">Find employment</option><option data-i18n="goal-residence">Obtain a residence permit</option><option data-i18n="goal-family">Family reunification</option><option data-i18n="goal-study">Study in Germany</option><option data-i18n="goal-business">Start a business</option></select></div><div class="form-group"><label class="form-label" data-i18n="country-residence">Current country of residence</label><input type="text" class="form-input" placeholder="e.g. Turkey, India, Egypt…" data-i18n-placeholder="country-placeholder"/></div><div class="form-group"><label class="form-label" data-i18n="professional-background">Professional background</label><select class="form-select"><option value="" data-i18n="select-field">Select your field</option><option data-i18n="field-it">IT & Technology</option><option data-i18n="field-engineering">Engineering</option><option data-i18n="field-healthcare">Healthcare & Medicine</option><option data-i18n="field-finance">Finance & Accounting</option><option data-i18n="field-education">Education</option><option data-i18n="field-trades">Trades & Skilled Work</option><option data-i18n="field-other">Other</option></select></div><div class="modal-footer"><span></span><button class="btn-primary" onclick="nextStep(2)" data-i18n="continue">Continue <i class="fas fa-arrow-right"></i></button></div></div><div class="step-content" id="step-2"><div class="form-row"><div class="form-group"><label class="form-label" data-i18n="first-name">First Name</label><input type="text" class="form-input" placeholder="Your first name" maxlength="100" pattern="[a-zA-Z \'-]*" data-i18n-placeholder="first-name-placeholder"/></div><div class="form-group"><label class="form-label" data-i18n="last-name">Last Name</label><input type="text" class="form-input" placeholder="Your last name" maxlength="100" pattern="[a-zA-Z \'-]*" data-i18n-placeholder="last-name-placeholder"/></div></div><div class="form-group"><label class="form-label" data-i18n="email-address">Email Address</label><input type="email" class="form-input" placeholder="you@example.com" maxlength="254" pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}" data-i18n-placeholder="email-placeholder"/></div><div class="form-group"><label class="form-label" data-i18n="phone-optional">Phone (optional)</label><input type="tel" class="form-input" placeholder="+90 xxx xxx xxxx" minlength="7" maxlength="20" pattern="[0-9+\-() ]*" data-i18n-placeholder="phone-placeholder"/></div><div class="modal-footer"><button class="modal-back" onclick="nextStep(1)" data-i18n="back">← Back</button><button class="btn-primary" onclick="nextStep(3)" data-i18n="continue">Continue <i class="fas fa-arrow-right"></i></button></div></div><div class="step-content" id="step-3"><div style="text-align:center;padding:8px 0 24px"><div style="width:56px;height:56px;background:var(--ice);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 20px"><svg fill="none" stroke="var(--blue-deep)" stroke-width="1.8" viewBox="0 0 24 24" width="24" height="24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div><div style="font-family:var(--font-serif);font-size:22px;font-weight:400;color:var(--text-dark);margin-bottom:10px" data-i18n="youre-on-list">You're on the list!</div><p style="font-size:13.5px;color:var(--text-light);line-height:1.7;max-width:340px;margin:0 auto;font-weight:300" data-i18n="advisor-reach-24h">One of our advisors will reach out within 24 hours to schedule your free consultation.</p></div><div class="modal-footer" style="justify-content:center"><button class="btn-primary" onclick="closeModal()" data-i18n="close">Close</button></div></div></div></div></div>
-
-<!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-XXXXXXXXXX');
-</script>
-  
-
 <script src="assets/js/main.js" defer></script>
-
+</body>
 </html>
-
