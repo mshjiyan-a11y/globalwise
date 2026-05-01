@@ -186,6 +186,47 @@
   </div>
 </section>
 
+<script src="assets/js/blog-system.js"></script>
+<script>
+// Blog Filter System
+document.addEventListener('DOMContentLoaded', function() {
+  const filterButtons = document.querySelectorAll('[data-filter]');
+  const blogCards = document.querySelectorAll('[data-category]');
+  
+  filterButtons.forEach(button => {
+    button.addEventListener('click', function() {
+      const filterValue = this.getAttribute('data-filter');
+      
+      // Update active button
+      filterButtons.forEach(btn => btn.classList.remove('active'));
+      this.classList.add('active');
+      this.style.background = 'var(--blue-deep)';
+      this.style.color = '#fff';
+      this.style.borderColor = 'var(--blue-deep)';
+      
+      // Filter cards
+      blogCards.forEach(card => {
+        if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+          card.style.display = 'block';
+          card.classList.add('reveal');
+        } else {
+          card.style.display = 'none';
+        }
+      });
+      
+      // Reset other buttons
+      filterButtons.forEach(btn => {
+        if (!btn.classList.contains('active')) {
+          btn.style.background = 'transparent';
+          btn.style.color = 'var(--text-mid)';
+          btn.style.borderColor = 'var(--border)';
+        }
+      });
+    });
+  });
+});
+</script>
+
 <!-- ═══ FOOTER ════════════════════════════════════════════ -->
 <footer class="site-footer">
   <div class="container">

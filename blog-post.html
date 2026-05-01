@@ -305,6 +305,141 @@ gtag('config', 'G-XXXXXXXXXX');
 </script>
   
 
+<script src="assets/js/blog-system.js"></script>
+<script>
+// Initialize blog post page
+document.addEventListener('DOMContentLoaded', async function() {
+  // Get post ID from URL
+  const urlParams = new URLSearchParams(window.location.search);
+  const postId = urlParams.get('id') || 'eu-blue-card-2025'; // Default post if no ID
+  
+  // Get post from blog system
+  const post = blogSystem.posts.find(p => p.id === postId);
+  
+  if (post) {
+    // Update page title and meta
+    document.title = post.title + ' - Global Wise Blog';
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc) metaDesc.content = post.excerpt;
+    
+    // Populate post content
+    const postContainer = document.querySelector('.blog-post-container');
+    if (postContainer) {
+      const postHTML = `
+        <article class="post-article">
+          <div class="post-header">
+            <img src="${post.featured_image}" alt="${post.title}" class="post-featured-image" loading="lazy">
+            <h1 class="post-title">${post.title}</h1>
+            <div class="post-meta-header">
+              <span class="meta-item">By <strong>${post.author}</strong></span>
+              <span class="meta-separator">•</span>
+              <span class="meta-item">${new Date(post.date).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}</span>
+              <span class="meta-separator">•</span>
+              <span class="meta-item">${post.read_time} min read</span>
+              <span class="meta-separator">•</span>
+              <span class="meta-item category-badge">${post.category.replace('-', ' ').toUpperCase()}</span>
+            </div>
+            <div class="post-tags">
+              ${post.tags.map(tag => `<a href="blog.html?tag=${encodeURIComponent(tag)}" class="post-tag">${tag}</a>`).join('')}
+            </div>
+          </div>
+          
+          <div class="post-content">
+            <p><strong>${post.excerpt}</strong></p>
+            ${post.content.split('\n\n').map(para => `<p>${para}</p>`).join('')}
+          </div>
+          
+          <div class="post-footer">
+            <div class="post-author-box">
+              <h4>About the Author</h4>
+              <p><strong>${post.author}</strong> is a migration expert at Global Wise with extensive experience in German immigration law and policy.</p>
+            </div>
+            
+            <div class="post-share">
+              <h4>Share this post</h4>
+              <div class="share-buttons">
+                <a href="https://www.facebook.com/sharer/sharer.php?u=${window.location.href}" target="_blank" class="share-btn facebook">
+                  <i class="fab fa-facebook-f"></i> Share
+                </a>
+                <a href="https://twitter.com/intent/tweet?url=${window.location.href}&text=${post.title}" target="_blank" class="share-btn twitter">
+                  <i class="fab fa-twitter"></i> Tweet
+                </a>
+                <a href="https://www.linkedin.com/sharing/share-offsite/?url=${window.location.href}" target="_blank" class="share-btn linkedin">
+                  <i class="fab fa-linkedin-in"></i> Share
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+        
+        <section class="related-posts-section">
+          <h2>Related Articles</h2>
+          <div class="related-posts-grid">
+            ${blogSystem.getRelatedPosts(postId, 3).map(relPost => `
+              <a href="blog-post.html?id=${relPost.id}" class="related-post-card">
+                <img src="${relPost.featured_image}" alt="${relPost.title}" loading="lazy">
+                <h4>${relPost.title}</h4>
+                <p>${relPost.excerpt}</p>
+                <span class="read-more">Read More →</span>
+              </a>
+            `).join('')}
+          </div>
+        </section>
+      `;
+      postContainer.innerHTML = postHTML;
+    }
+  } else {
+    // Post not found
+    const postContainer = document.querySelector('.blog-post-container');
+    if (postContainer) {
+      postContainer.innerHTML = '<div style="text-align:center; padding: 60px 20px;"><h2>Post not found</h2><p>The blog post you\'re looking for doesn\'t exist.</p><a href="blog.html" class="btn-primary">Back to Blog</a></div>';
+    }
+  }
+});
+</script>
+<style>
+.post-article { margin-bottom: 80px; }
+.post-featured-image { width: 100%; max-height: 500px; object-fit: cover; border-radius: 12px; margin-bottom: 40px; }
+.post-title { font-size: 2.8rem; font-family: var(--font-serif); font-weight: 400; margin-bottom: 20px; line-height: 1.2; }
+.post-meta-header { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 20px; font-size: 14px; color: var(--text-light); }
+.meta-separator { color: var(--border); }
+.category-badge { background: var(--ice); color: var(--blue-deep); padding: 4px 10px; border-radius: 4px; font-weight: 600; }
+.post-tags { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 40px; padding-top: 20px; border-top: 1px solid var(--border); }
+.post-tag { display: inline-block; background: var(--light); padding: 6px 14px; border-radius: 20px; font-size: 12px; color: var(--text-mid); transition: all 0.2s; text-decoration: none; }
+.post-tag:hover { background: var(--blue-deep); color: white; }
+.post-content { font-size: 16px; line-height: 1.8; color: var(--text-dark); margin-bottom: 40px; }
+.post-content p { margin-bottom: 16px; }
+.post-content strong { color: var(--text-dark); font-weight: 600; }
+.post-footer { margin-top: 60px; padding-top: 40px; border-top: 1px solid var(--border); }
+.post-author-box { background: var(--ice); padding: 24px; border-radius: 8px; margin-bottom: 40px; }
+.post-author-box h4 { margin-bottom: 12px; color: var(--text-dark); }
+.post-share { margin-bottom: 40px; }
+.post-share h4 { margin-bottom: 16px; color: var(--text-dark); }
+.share-buttons { display: flex; gap: 12px; }
+.share-btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border: 1px solid var(--border); border-radius: 6px; color: var(--text-mid); text-decoration: none; transition: all 0.2s; font-size: 14px; }
+.share-btn:hover { border-color: var(--blue-deep); color: var(--blue-deep); }
+.share-btn.facebook:hover { color: #1877f2; border-color: #1877f2; }
+.share-btn.twitter:hover { color: #1da1f2; border-color: #1da1f2; }
+.share-btn.linkedin:hover { color: #0a66c2; border-color: #0a66c2; }
+.related-posts-section { margin-top: 80px; padding-top: 40px; border-top: 1px solid var(--border); }
+.related-posts-section h2 { font-family: var(--font-serif); font-size: 2rem; margin-bottom: 40px; }
+.related-posts-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px; }
+.related-post-card { display: block; text-decoration: none; border-radius: 8px; overflow: hidden; transition: all 0.3s; border: 1px solid var(--border); }
+.related-post-card:hover { transform: translateY(-8px); box-shadow: 0 20px 40px rgba(47,79,111,0.1); }
+.related-post-card img { width: 100%; height: 200px; object-fit: cover; display: block; }
+.related-post-card h4 { font-size: 1.1rem; margin: 16px 16px 8px; color: var(--text-dark); font-weight: 600; }
+.related-post-card p { margin: 0 16px 12px; font-size: 13px; color: var(--text-light); line-height: 1.6; }
+.related-post-card .read-more { display: inline-block; margin: 0 16px 16px; color: var(--blue-deep); font-weight: 600; font-size: 13px; }
+.related-post-card:hover .read-more { color: var(--blue-mid); }
+
+@media (max-width: 768px) {
+  .post-title { font-size: 1.8rem; }
+  .post-meta-header { font-size: 12px; }
+  .post-content { font-size: 15px; }
+  .related-posts-grid { grid-template-columns: 1fr; }
+}
+</style>
+
 <script src="assets/js/main.js" defer></script>
 
 </html>
