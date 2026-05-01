@@ -159,8 +159,23 @@ function initBlogListPage() {
   const filterButtons = document.querySelectorAll('[data-filter]');
   const blogGrid = document.querySelector('.blog-grid-equal');
   
+  // Initialize: Show all posts on page load
+  if (blogGrid) {
+    blogGrid.innerHTML = blogSystem.renderBlogCards(blogSystem.posts);
+  }
+  
+  // Set "All Topics" button as active by default
+  const allButton = document.querySelector('[data-filter="all"]');
+  if (allButton) {
+    allButton.classList.add('active');
+    allButton.style.background = 'var(--blue-deep)';
+    allButton.style.color = '#fff';
+    allButton.style.borderColor = 'var(--blue-deep)';
+  }
+  
   filterButtons.forEach(button => {
-    button.addEventListener('click', function() {
+    button.addEventListener('click', function(e) {
+      e.preventDefault();
       const filterValue = this.getAttribute('data-filter');
       blogSystem.currentFilter = filterValue;
       

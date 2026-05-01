@@ -187,58 +187,6 @@
 </section>
 
 <script src="assets/js/blog-system.js"></script>
-<script>
-// Blog Filter System
-document.addEventListener('DOMContentLoaded', function() {
-  const filterButtons = document.querySelectorAll('[data-filter]');
-  const blogCards = document.querySelectorAll('[data-category]');
-  
-  // Initialize: Show all cards on first load
-  blogCards.forEach(card => {
-    card.style.display = 'block';
-  });
-  
-  // Add click listeners to filter buttons
-  filterButtons.forEach(button => {
-    button.addEventListener('click', function(e) {
-      e.preventDefault();
-      const filterValue = this.getAttribute('data-filter');
-      
-      // Update active button styling
-      filterButtons.forEach(btn => {
-        btn.classList.remove('active');
-        btn.style.background = 'transparent';
-        btn.style.color = 'var(--text-mid)';
-        btn.style.borderColor = 'var(--border)';
-      });
-      
-      this.classList.add('active');
-      this.style.background = 'var(--blue-deep)';
-      this.style.color = '#fff';
-      this.style.borderColor = 'var(--blue-deep)';
-      
-      // Filter and show/hide cards
-      blogCards.forEach(card => {
-        const cardCategory = card.getAttribute('data-category');
-        if (filterValue === 'all') {
-          card.style.display = 'block';
-          card.style.animation = 'none';
-          // Trigger reflow
-          void card.offsetWidth;
-          card.style.animation = '';
-        } else if (cardCategory === filterValue) {
-          card.style.display = 'block';
-          card.style.animation = 'none';
-          void card.offsetWidth;
-          card.style.animation = '';
-        } else {
-          card.style.display = 'none';
-        }
-      });
-    });
-  });
-});
-</script>
 
 <!-- ═══ FOOTER ════════════════════════════════════════════ -->
 <footer class="site-footer">
