@@ -165,49 +165,90 @@
 <!-- ═══ HERO ══════════════════════════════════════════════ -->
 <main id="main-content">
   <section class="hero">
-  <div class="hero-left">
-    <div class="hero-eyebrow" data-i18n="hero-eyebrow">Germany Immigration Experts</div>
-    <h1 class="hero-headline" data-i18n="hero-headline">Your <em>Future in<br>Germany</em> — guided<br>with precision.</h1>
-    <p class="hero-sub" data-i18n="hero-subtitle">We help skilled professionals and families relocate, settle, and build careers in Germany. Trusted consultancy with over a decade of proven success.</p>
-    <div class="hero-ctas">
-      <button class="btn-primary" onclick="openModal()">
-        <span data-i18n="cta-primary">Start Your Journey</span>
-        <i class="fas fa-arrow-right"></i>
-      </button>
-      <a href="services.html" class="btn-ghost">
-        <span data-i18n="explore-services">Explore Services</span>
-        <i class="fas fa-arrow-right"></i>
-      </a>
+    <div class="hero-background">
+      <div class="hero-gradient-orb hero-orb-1"></div>
+      <div class="hero-gradient-orb hero-orb-2"></div>
+      <div class="hero-grid-pattern"></div>
     </div>
-    <div class="hero-trust">
-      <div class="trust-stat">
-        <div class="trust-number">3,400+</div>
-        <div class="trust-label" data-i18n="visas-obtained">Visas Obtained</div>
+    
+    <div class="hero-container">
+      <div class="hero-left">
+        <div class="hero-badge">
+          <i class="fas fa-check-circle"></i>
+          <span data-i18n="hero-eyebrow">Germany Immigration Experts</span>
+        </div>
+        
+        <h1 class="hero-headline" data-i18n="hero-headline">
+          Your <em>Future in<br>Germany</em><br>
+          <span class="hero-subheadline">starts here</span>
+        </h1>
+        
+        <p class="hero-sub" data-i18n="hero-subtitle">We help skilled professionals and families relocate, settle, and build careers in Germany. Trusted consultancy with over a decade of proven success.</p>
+        
+        <div class="hero-ctas">
+          <button class="btn-primary btn-lg" onclick="openModal()">
+            <span data-i18n="cta-primary">Start Your Journey</span>
+            <i class="fas fa-arrow-right"></i>
+          </button>
+          <a href="services.html" class="btn-outline">
+            <span data-i18n="explore-services">Explore Services</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+        
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-number" data-value="3400">0</div>
+            <div class="stat-label" data-i18n="visas-obtained">Visas Obtained</div>
+          </div>
+          <div class="stat-separator"></div>
+          <div class="stat-item">
+            <div class="stat-number" data-value="12">0</div>
+            <div class="stat-label" data-i18n="experience">Years Experience</div>
+          </div>
+          <div class="stat-separator"></div>
+          <div class="stat-item">
+            <div class="stat-number" data-value="97">0</div>
+            <span class="stat-percent">%</span>
+            <div class="stat-label" data-i18n="success-rate">Success Rate</div>
+          </div>
+        </div>
       </div>
-      <div class="trust-divider"></div>
-      <div class="trust-stat">
-        <div class="trust-number">12 yrs</div>
-        <div class="trust-label" data-i18n="experience">Experience</div>
+      
+      <div class="hero-right">
+        <div class="hero-image-container">
+          <div class="hero-image-frame">
+            <img src="assets/img/almanya-galeri/20919.jpg" alt="Berlin Urban Landscape Germany" loading="lazy" class="hero-main-image">
+          </div>
+          
+          <div class="hero-float-card hero-card-primary">
+            <div class="card-icon">
+              <i class="fas fa-certificate"></i>
+            </div>
+            <div class="card-content">
+              <div class="float-card-label" data-i18n="latest-approval">Latest Approval</div>
+              <div class="float-card-value" data-i18n="blue-card-label">Blue Card</div>
+              <div class="float-card-sub" data-i18n="blue-card-sub">IT Engineer · 3 days ago</div>
+            </div>
+          </div>
+          
+          <div class="hero-float-card hero-card-secondary">
+            <div class="card-stat">
+              <div class="card-stat-number">12 yrs</div>
+              <div class="card-stat-label">Industry<br>Leading</div>
+            </div>
+          </div>
+        </div>
       </div>
-      <div class="trust-divider"></div>
-      <div class="trust-stat">
-        <div class="trust-number">97%</div>
-        <div class="trust-label" data-i18n="success-rate">Success Rate</div>
+    </div>
+    
+    <div class="hero-scroll-indicator">
+      <span data-i18n="scroll">Scroll to explore</span>
+      <div class="scroll-arrow">
+        <i class="fas fa-chevron-down"></i>
       </div>
     </div>
-  </div>
-  <div class="hero-right">
-    <div class="hero-img-wrap">
-      <img src="assets/img/almanya-galeri/20919.jpg" alt="Berlin Urban Landscape Germany" loading="lazy">
-      <div class="hero-img-overlay"></div>
-    </div>
-    <div class="hero-float-card">
-      <div class="float-card-label" data-i18n="latest-approval">Latest Approval</div>
-      <div class="float-card-value" data-i18n="blue-card-label">Blue Card</div>
-      <div class="float-card-sub" data-i18n="blue-card-sub">IT Engineer · 3 days ago</div>
-    </div>
-  </div>
-</section>
+  </section>
 
 <!-- ═══ INTRO STRIP ═══════════════════════════════════════ -->
 <section class="intro-strip">
@@ -601,6 +642,49 @@
 <script src="assets/js/main.js" defer></script>
 
 <!-- Google Analytics -->
+<script>
+// Hero Stats Counter Animation
+function animateStats() {
+  const stats = document.querySelectorAll('.stat-number');
+  
+  stats.forEach(stat => {
+    const finalValue = parseInt(stat.getAttribute('data-value')) || parseInt(stat.textContent);
+    let currentValue = 0;
+    const increment = Math.ceil(finalValue / 50);
+    
+    const interval = setInterval(() => {
+      currentValue += increment;
+      if (currentValue >= finalValue) {
+        stat.textContent = finalValue;
+        clearInterval(interval);
+      } else {
+        stat.textContent = currentValue;
+      }
+    }, 30);
+  });
+}
+
+// Trigger animation when hero stats become visible
+const observerOptions = {
+  threshold: 0.3,
+  rootMargin: '0px 0px -100px 0px'
+};
+
+const statsObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting && entry.target.classList.contains('hero-stats')) {
+      animateStats();
+      statsObserver.unobserve(entry.target);
+    }
+  });
+}, observerOptions);
+
+const heroStats = document.querySelector('.hero-stats');
+if (heroStats) {
+  statsObserver.observe(heroStats);
+}
+</script>
+
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
 <script>
 window.dataLayer = window.dataLayer || [];

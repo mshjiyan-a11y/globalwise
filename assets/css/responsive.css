@@ -31,13 +31,55 @@
   .service-card-desc { font-size: 9px; }
 
   /* Hero */
-  .hero { grid-template-columns: 1fr; min-height: auto; }
-  .page-hero { grid-template-columns: 1fr; min-height: auto; }
-  .hero-left { padding: 80px 24px 60px; }
-  .page-hero .hero-left { padding: 80px 24px 60px; }
-  .hero-right { height: 360px; }
-  .page-hero .hero-right { height: 320px; }
-  .hero-float-card { display: none; }
+  .hero { }
+  .page-hero { }
+  
+  .hero-container { 
+    grid-template-columns: 1fr; 
+    gap: 40px;
+    padding: 0 24px;
+  }
+  
+  .hero-left { 
+    padding: 60px 0;
+  }
+  
+  .page-hero .hero-left { padding: 50px 24px; }
+  
+  .hero-headline { 
+    font-size: clamp(36px, 4vw, 52px); 
+  }
+  
+  .hero-right { 
+    min-height: 360px;
+  }
+  
+  .hero-image-container {
+    max-width: 100%;
+    aspect-ratio: 3/4;
+  }
+  
+  .hero-card-primary { 
+    left: 50%;
+    bottom: -20px;
+    transform: translateX(-50%);
+    z-index: 10;
+  }
+  
+  .hero-card-secondary { 
+    display: none;
+  }
+  
+  .hero-stats { 
+    flex-wrap: wrap; 
+    gap: 24px; 
+  }
+  
+  .stat-separator {
+    display: none;
+  }
+  
+  .hero-float-card { }
   .hero-trust { flex-wrap: wrap; gap: 16px; }
 
   /* Sections */
