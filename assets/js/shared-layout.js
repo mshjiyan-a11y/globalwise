@@ -47,7 +47,7 @@ const HEADER_HTML_TEMPLATE = `<!-- ═══ HEADER ═════════�
         <div class="mega-menu">
           <div class="mega-menu-grid">
             <a href="{BASE}service-detail-visa-residence.html" class="service-card">
-              <img src="assets/img/almanya-galeri/153.jpg" alt="Visa & Residence" class="service-card-image">
+              <img src="{BASE}assets/img/almanya-galeri/153.jpg" alt="Visa & Residence" class="service-card-image">
               <div class="service-card-title">Visa & Residence</div>
               <div class="service-card-desc">German visas and residence permits</div>
             </a>

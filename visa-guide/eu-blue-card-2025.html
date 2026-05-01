@@ -92,17 +92,17 @@ document.addEventListener('DOMContentLoaded', async function() {
     document.getElementById('postImage').src = post.featured_image;
     document.getElementById('postContent').innerHTML = post.content;
     
-    'const relatedPosts = blogSystem.getRelatedPosts(postId, 3);
+    const relatedPosts = blogSystem.getRelatedPosts(postId, 3);
     const relatedHtml = relatedPosts.map(p => `
       <a href="../${p.category}/${p.slug}.html" class="blog-card reveal-up">
         <div class="blog-card-img"><img src="${p.featured_image}" alt="${p.title}" loading="lazy"></div>
         <div class="blog-card-body">
-          <div class="blog-card-tag">${p.category.replace('-' , ' '  ).charAt(0).toUpperCase() + p.category.replace('-', ' ')  .substring(1)}</div>
+          <div class="blog-card-tag">${p.category.replace('-', ' ').charAt(0).toUpperCase() + p.category.replace('-', ' ').substring(1)}</div>
           <h3 class="blog-card-title">${p.title}</h3>
           <div class="blog-card-date">${new Date(p.date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</div>
         </div>
       </a>
-    `).join(');
+    `).join('');
     document.getElementById('relatedPosts').innerHTML = relatedHtml;
     
     // Initialize reveal animations for dynamically added cards
@@ -118,7 +118,7 @@ document.addEventListener('DOMContentLoaded', async function() {
     document.querySelectorAll('#relatedPosts .blog-card').forEach(el => {
       el.style.opacity = '0';
       revealObserver.observe(el);
-    });'
+    });
   }
 });
 </script>
