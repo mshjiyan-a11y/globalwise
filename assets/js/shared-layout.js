@@ -183,9 +183,40 @@ const FOOTER_HTML_TEMPLATE = `<!-- ═══ FOOTER ═════════�
  * - /some/deep/path/page.html returns "../../"
  */
 function getBasePath() {
-  const pathParts = window.location.pathname.split('/').filter(p => p && p !== window.location.hostname);
-  const depth = pathParts.length - 1; // -1 because last part is the filename
-  return depth > 0 ? Array(depth + 1).join('../') : '';
+  const pathname = window.location.pathname;
+  
+  // Handle both file:// and http(s):// protocols
+  // For file://, pathname looks like: /c:/path/to/globalwise/page.html or /c:/path/to/globalwise/subdirectory/page.html
+  // For http(s)://, pathname looks like: /path/to/page.html
+  
+  // Split by forward slash
+  const parts = pathname.split('/').filter(p => p);
+  
+  // Find the index of 'globalwise' folder (our project root indicator)
+  const globalwiseIndex = parts.findIndex(p => p.toLowerCase() === 'globalwise');
+  
+  if (globalwiseIndex === -1) {
+    // Fallback: count parts from the end, assuming standard structure
+    // For root pages: page.html (0 subdirs)
+    // For subdirectory pages: subdir/page.html (1 subdir)
+    const filename = parts[parts.length - 1];
+    const isRootPage = parts[parts.length - 2]?.toLowerCase() === 'globalwise';
+    
+    // Count subdirectories from the filename backwards
+    let depth = 0;
+    for (let i = parts.length - 2; i >= 0; i--) {
+      const part = parts[i].toLowerCase();
+      if (part === 'globalwise') break;
+      if (!part.includes('.')) depth++; // Don't count file extensions
+    }
+    return depth > 0 ? Array(depth + 1).join('../') : '';
+  }
+  
+  // Calculate depth from globalwise folder to current page
+  // Example: globalwise/contact.html = 0 (root) = ""
+  // Example: globalwise/visa-guide/slug.html = 1 (subdirectory) = "../"
+  const depthFromRoot = parts.length - globalwiseIndex - 2; // -2 for globalwise and filename
+  return depthFromRoot > 0 ? Array(depthFromRoot + 1).join('../') : '';
 }
 
 /**
