@@ -305,6 +305,8 @@ function initBlogListPage() {
     const html = blogSystem.renderBlogCards(blogSystem.posts);
     console.log('Rendering HTML:', html.substring(0, 200));
     blogGrid.innerHTML = html;
+    console.log('Initial grid innerHTML set. Grid HTML now:', blogGrid.innerHTML.substring(0, 100));
+    console.log('Grid children count:', blogGrid.children.length);
   } else {
     console.log('blogGrid not found or no posts');
   }
@@ -349,6 +351,8 @@ function initBlogListPage() {
         const html = blogSystem.renderBlogCards(filteredPosts);
         console.log('Rendering filtered HTML:', html.substring(0, 200));
         blogGrid.innerHTML = html;
+        console.log('Grid innerHTML set. Grid HTML now:', blogGrid.innerHTML.substring(0, 100));
+        console.log('Grid children count:', blogGrid.children.length);
       }
     });
   });
