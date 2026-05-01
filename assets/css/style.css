@@ -97,7 +97,7 @@ nav { display: flex; align-items: center; gap: 8px; }
   position: relative;
   padding-top: 124px;
   min-height: 100vh;
-  display: grid;
+  display: block;
   overflow: hidden;
 }
 
