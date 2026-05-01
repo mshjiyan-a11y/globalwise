@@ -296,9 +296,17 @@ function initBlogListPage() {
   const filterButtons = document.querySelectorAll('[data-filter]');
   const blogGrid = document.querySelector('.blog-grid-equal');
   
+  console.log('initBlogListPage called');
+  console.log('blogSystem.posts:', blogSystem.posts);
+  console.log('blogGrid element:', blogGrid);
+  
   // Initialize: Show all posts on page load
-  if (blogGrid) {
-    blogGrid.innerHTML = blogSystem.renderBlogCards(blogSystem.posts);
+  if (blogGrid && blogSystem.posts.length > 0) {
+    const html = blogSystem.renderBlogCards(blogSystem.posts);
+    console.log('Rendering HTML:', html.substring(0, 200));
+    blogGrid.innerHTML = html;
+  } else {
+    console.log('blogGrid not found or no posts');
   }
   
   // Set "All Topics" button as active by default
@@ -314,6 +322,9 @@ function initBlogListPage() {
     button.addEventListener('click', function(e) {
       e.preventDefault();
       const filterValue = this.getAttribute('data-filter');
+      console.log('Filter clicked:', filterValue);
+      console.log('Available posts:', blogSystem.posts.length);
+      
       blogSystem.currentFilter = filterValue;
       
       // Update active button styling
@@ -331,8 +342,13 @@ function initBlogListPage() {
       
       // Filter and render posts
       const filteredPosts = blogSystem.getPostsByCategory(filterValue);
+      console.log('Filtered posts count:', filteredPosts.length);
+      console.log('Filtered posts:', filteredPosts);
+      
       if (blogGrid) {
-        blogGrid.innerHTML = blogSystem.renderBlogCards(filteredPosts);
+        const html = blogSystem.renderBlogCards(filteredPosts);
+        console.log('Rendering filtered HTML:', html.substring(0, 200));
+        blogGrid.innerHTML = html;
       }
     });
   });
