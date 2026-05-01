@@ -60,9 +60,7 @@
 <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
   
 <body>
-<!-- Skip to main content link -->
-<a href="#main-content" class="skip-to-main" style="position:absolute;top:-40px;left:0;background:#002E6B;color:#fff;padding:8px 16px;text-decoration:none;font-size:12px;z-index:99999">Skip to main content</a>
-<script>document.querySelector('.skip-to-main').addEventListener('focus', function() { this.style.top = '0'; }); document.querySelector('.skip-to-main').addEventListener('blur', function() { this.style.top = '-40px'; }); </script>
+<script src="assets/js/shared-layout.js"></script>
 
 <!-- ═══ TOP BAR ═════════════════════════════════════════ -->
 <div class="top-bar">
@@ -551,74 +549,8 @@
 </section>
 
 <!-- ═══ FOOTER ════════════════════════════════════════════ -->
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <div class="footer-logo"><div class="footer-logo-mark"><svg fill="none" stroke="#fff" stroke-width="1.8" viewBox="0 0 24 24" width="16" height="16"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M8 12h8M12 8v8"/></svg></div><span class="footer-logo-text">GlobalWise</span></div>
-        <p class="footer-desc" data-i18n="footer-desc">Turkey's trusted immigration and employment consultancy. Guiding professionals and families to their future since 2012.</p>
-        <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span class="footer-contact-text">Veysel Karani, Ceyhan Sk. No:6, 34885 Sancaktepe/İstanbul</span></div>
-        <div class="footer-contact-item"><i class="fas fa-envelope"></i><span class="footer-contact-text">info@globalwise.com</span></div>
-        <div class="footer-contact-item"><i class="fas fa-phone"></i><span class="footer-contact-text">0545 663 64 99</span></div>
-        <div class="footer-social-links"><a href="https://www.linkedin.com/company/globalwise-immigration/" class="footer-social-link" title="LinkedIn"><i class="fab fa-linkedin"></i></a><a href="https://www.facebook.com/globalwise.germany/" class="footer-social-link" title="Facebook"><i class="fab fa-facebook"></i></a><a href="https://twitter.com/globalwise_de" class="footer-social-link" title="Twitter"><i class="fab fa-twitter"></i></a><a href="https://www.instagram.com/globalwisecom/" class="footer-social-link" title="Instagram"><i class="fab fa-instagram"></i></a><a href="mailto:info@globalwise.com" class="footer-social-link" title="Email"><i class="fas fa-envelope"></i></a></div>
-      </div>
-      <div><div class="footer-col-title">Services</div><ul class="footer-links"><li><a href="service-detail.html">Visa &amp; Residence</a></li><li><a href="service-detail.html">Job Placement</a></li><li><a href="service-detail.html">EU Blue Card</a></li><li><a href="service-detail.html">Family Reunification</a></li><li><a href="service-detail.html">Qualification Recognition</a></li><li><a href="service-detail.html">Language &amp; Integration</a></li></ul></div>
-      <div><div class="footer-col-title" data-i18n="company">Company</div><ul class="footer-links"><li><a href="about.html">About Us</a></li><li><a href="blog.html">Blog & Guides</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li></ul></div>
-      <div class="footer-newsletter"><div class="footer-col-title" data-i18n="stay-updated">Stay Updated</div><p data-i18n="newsletter-text">Immigration news, policy changes and tips — delivered monthly. No spam.</p><div class="newsletter-form"><input type="email" class="newsletter-input" placeholder="Your email"/ maxlength="254" pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}" data-i18n-placeholder="your-email"><button class="newsletter-btn" data-i18n="join">Join</button></div></div>
-    </div>
-    <div class="footer-badges">
-      <div class="footer-badge">
-        <div class="footer-badge-icon">⚖️</div>
-        <div class="footer-badge-text">
-          <div class="footer-badge-label">Officially Licensed</div>
-          <div class="footer-badge-sub">German Immigration</div>
-        </div>
-      </div>
-      <div class="footer-badge">
-        <div class="footer-badge-icon">⏱️</div>
-        <div class="footer-badge-text">
-          <div class="footer-badge-label">12+ Years</div>
-          <div class="footer-badge-sub">Of Experience</div>
-        </div>
-      </div>
-      <div class="footer-badge">
-        <div class="footer-badge-icon">👥</div>
-        <div class="footer-badge-text">
-          <div class="footer-badge-label">5000+</div>
-          <div class="footer-badge-sub">Clients Served</div>
-        </div>
-      </div>
-      <div class="footer-badge">
-        <div class="footer-badge-icon"><i class="fas fa-check"></i></div>
-        <div class="footer-badge-text">
-          <div class="footer-badge-label">98%</div>
-          <div class="footer-badge-sub">Success Rate</div>
-        </div>
-      </div>
-      <div class="footer-badge">
-        <div class="footer-badge-icon">🔒</div>
-        <div class="footer-badge-text">
-          <div class="footer-badge-label">GDPR</div>
-          <div class="footer-badge-sub">Compliant</div>
-        </div>
-      </div>
-      <div class="footer-badge">
-        <div class="footer-badge-icon">⏰</div>
-        <div class="footer-badge-text">
-          <div class="footer-badge-label">24/7</div>
-          <div class="footer-badge-sub">Support</div>
-        </div>
-      </div>
-    </div>
-    <div style="text-align: center; margin: 30px 0; padding: 20px 0; border-top: 1px solid rgba(255,255,255,0.1);">
-      <div class="germany-badge">
-        <span class="germany-badge-flag"></span>
-        Made for Germany
-      </div>
-    </div>
-    <div class="footer-bottom"><div class="footer-copy" data-i18n="footer-copy">© 2025 Global Wise GmbH. All rights reserved.</div><div class="footer-legal"><a href="#" data-i18n="imprint">Imprint</a><a href="#" data-i18n="cookie-settings">Cookie Settings</a></div></div>
-  </div>
-</footer>
+<!-- Footer is injected by shared-layout.js -->
+
 
 <!-- ═══ AGENTS ════════════════════════════════════════════ -->
 <div class="agents-widget">
